@@ -1,6 +1,12 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PageTransition from "@/components/animations/PageTransition";
+import FadeInUp from "@/components/animations/FadeInUp";
+import StaggerContainer from "@/components/animations/StaggerContainer";
+import StaggerItem from "@/components/animations/StaggerItem";
+import ScaleOnHover from "@/components/animations/ScaleOnHover";
+import PulseButton from "@/components/animations/PulseButton";
 
 export default function FAQ() {
   const faqs = [
@@ -120,78 +126,102 @@ export default function FAQ() {
   ];
 
   return (
-    <div className="min-h-screen">
-      <Header />
-      {/* ヘッダー */}
-      <section className="bg-blue-600 text-white py-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
-            よくある質問
-          </h1>
-          <p className="text-xl text-center opacity-90">
-            お客様からよくいただくご質問にお答えします
-          </p>
-        </div>
-      </section>
+    <PageTransition>
+      <div className="min-h-screen">
+        <Header />
+        {/* ヘッダー */}
+        <section className="bg-blue-600 text-white py-16">
+          <div className="container mx-auto px-4">
+            <FadeInUp>
+              <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
+                よくある質問
+              </h1>
+            </FadeInUp>
+            <FadeInUp delay={0.2}>
+              <p className="text-xl text-center opacity-90">
+                お客様からよくいただくご質問にお答えします
+              </p>
+            </FadeInUp>
+          </div>
+        </section>
 
       {/* FAQコンテンツ */}
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            {faqs.map((category, categoryIndex) => (
-              <div key={categoryIndex} className="mb-12">
-                <div className="flex items-center mb-8">
-                  <div className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">
-                    {categoryIndex + 1}
-                  </div>
-                  <h2 className="text-2xl font-bold">{category.category}</h2>
-                </div>
-                
-                <div className="space-y-4">
-                  {category.questions.map((faq, faqIndex) => (
-                    <details key={faqIndex} className="bg-white rounded-lg shadow-md">
-                      <summary className="p-6 cursor-pointer font-semibold hover:bg-gray-50 flex items-start">
-                        <span className="text-blue-600 mr-3 mt-1 text-sm">Q.</span>
-                        <span>{faq.q}</span>
-                      </summary>
-                      <div className="px-6 pb-6">
-                        <div className="flex items-start">
-                          <span className="text-green-600 mr-3 mt-1 text-sm font-bold">A.</span>
-                          <p className="text-gray-700 leading-relaxed">{faq.a}</p>
+            <StaggerContainer>
+              {faqs.map((category, categoryIndex) => (
+                <StaggerItem key={categoryIndex}>
+                  <div className="mb-12">
+                    <FadeInUp>
+                      <div className="flex items-center mb-8">
+                        <div className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">
+                          {categoryIndex + 1}
                         </div>
+                        <h2 className="text-2xl font-bold">{category.category}</h2>
                       </div>
-                    </details>
-                  ))}
-                </div>
-              </div>
-            ))}
+                    </FadeInUp>
+                    
+                    <StaggerContainer className="space-y-4">
+                      {category.questions.map((faq, faqIndex) => (
+                        <StaggerItem key={faqIndex}>
+                          <ScaleOnHover className="bg-white rounded-lg shadow-md">
+                            <details>
+                              <summary className="p-6 cursor-pointer font-semibold hover:bg-gray-50 flex items-start">
+                                <span className="text-blue-600 mr-3 mt-1 text-sm">Q.</span>
+                                <span>{faq.q}</span>
+                              </summary>
+                              <div className="px-6 pb-6">
+                                <div className="flex items-start">
+                                  <span className="text-green-600 mr-3 mt-1 text-sm font-bold">A.</span>
+                                  <p className="text-gray-700 leading-relaxed">{faq.a}</p>
+                                </div>
+                              </div>
+                            </details>
+                          </ScaleOnHover>
+                        </StaggerItem>
+                      ))}
+                    </StaggerContainer>
+                  </div>
+                </StaggerItem>
+              ))}
+            </StaggerContainer>
           </div>
         </div>
       </section>
 
-      {/* 解決しない場合のCTA */}
-      <section className="py-16 bg-blue-50">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">解決しないご質問がありますか？</h2>
-          <p className="text-xl text-gray-600 mb-8">
-            上記で解決しないご質問やより詳しい内容については、お気軽にお問い合わせください
-          </p>
-          <Link 
-            href="/contact"
-            className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
-          >
-            お問い合わせする
-          </Link>
-          <Link 
-            href="/"
-            className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
-          >
-            トップページに戻る
-          </Link>
-        </div>
-      </section>
+        {/* 解決しない場合のCTA */}
+        <section className="py-16 bg-blue-50">
+          <div className="container mx-auto px-4 text-center">
+            <FadeInUp>
+              <h2 className="text-3xl font-bold mb-4">解決しないご質問がありますか？</h2>
+            </FadeInUp>
+            <FadeInUp delay={0.2}>
+              <p className="text-xl text-gray-600 mb-8">
+                上記で解決しないご質問やより詳しい内容については、お気軽にお問い合わせください
+              </p>
+            </FadeInUp>
+            <FadeInUp delay={0.4}>
+              <PulseButton>
+                <Link 
+                  href="/contact"
+                  className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
+                >
+                  お問い合わせする
+                </Link>
+              </PulseButton>
+              <Link 
+                href="/"
+                className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
+              >
+                トップページに戻る
+              </Link>
+            </FadeInUp>
+          </div>
+        </section>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </PageTransition>
   );
 }

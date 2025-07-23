@@ -3,6 +3,14 @@
 import { useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PageTransition from "@/components/animations/PageTransition";
+import FadeInUp from "@/components/animations/FadeInUp";
+import FadeInLeft from "@/components/animations/FadeInLeft";
+import FadeInRight from "@/components/animations/FadeInRight";
+import StaggerContainer from "@/components/animations/StaggerContainer";
+import StaggerItem from "@/components/animations/StaggerItem";
+import ScaleOnHover from "@/components/animations/ScaleOnHover";
+import PulseButton from "@/components/animations/PulseButton";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -36,74 +44,94 @@ export default function Contact() {
 
   if (isSubmitted) {
     return (
-      <div className="min-h-screen">
-        <Header />
-        {/* 送信完了メッセージ */}
-        <section className="py-32">
-          <div className="container mx-auto px-4 text-center">
-            <div className="max-w-2xl mx-auto">
-              <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <span className="text-4xl">✅</span>
+      <PageTransition>
+        <div className="min-h-screen">
+          <Header />
+          {/* 送信完了メッセージ */}
+          <section className="py-32">
+            <div className="container mx-auto px-4 text-center">
+              <div className="max-w-2xl mx-auto">
+                <FadeInUp>
+                  <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <span className="text-4xl">✅</span>
+                  </div>
+                </FadeInUp>
+                <FadeInUp delay={0.2}>
+                  <h1 className="text-3xl font-bold mb-4">お問い合わせありがとうございます</h1>
+                </FadeInUp>
+                <FadeInUp delay={0.4}>
+                  <p className="text-gray-600 mb-8">
+                    お送りいただいたメッセージを確認いたしました。<br />
+                    24時間以内にご返信いたしますので、しばらくお待ちください。
+                  </p>
+                </FadeInUp>
+                <FadeInUp delay={0.6}>
+                  <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-8">
+                    <h3 className="font-semibold mb-2">次のステップ</h3>
+                    <ul className="text-sm text-gray-600 space-y-1">
+                      <li>• 担当者がメッセージを確認いたします</li>
+                      <li>• 内容に応じて詳細ご相談の日程調整をご提案いたします</li>
+                      <li>• 初回相談は完全無料です</li>
+                    </ul>
+                  </div>
+                </FadeInUp>
+                <FadeInUp delay={0.8}>
+                  <PulseButton>
+                    <button 
+                      onClick={() => {
+                        setIsSubmitted(false);
+                        setFormData({ name: "", email: "", company: "", message: "" });
+                      }}
+                      className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors mr-4"
+                    >
+                      新しい問い合わせを送信
+                    </button>
+                  </PulseButton>
+                  <a 
+                    href="/"
+                    className="inline-block border border-gray-300 text-gray-700 px-6 py-3 rounded-lg hover:bg-gray-50 transition-colors"
+                  >
+                    トップページに戻る
+                  </a>
+                </FadeInUp>
               </div>
-              <h1 className="text-3xl font-bold mb-4">お問い合わせありがとうございます</h1>
-              <p className="text-gray-600 mb-8">
-                お送りいただいたメッセージを確認いたしました。<br />
-                24時間以内にご返信いたしますので、しばらくお待ちください。
-              </p>
-              <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-8">
-                <h3 className="font-semibold mb-2">次のステップ</h3>
-                <ul className="text-sm text-gray-600 space-y-1">
-                  <li>• 担当者がメッセージを確認いたします</li>
-                  <li>• 内容に応じて詳細ご相談の日程調整をご提案いたします</li>
-                  <li>• 初回相談は完全無料です</li>
-                </ul>
-              </div>
-              <button 
-                onClick={() => {
-                  setIsSubmitted(false);
-                  setFormData({ name: "", email: "", company: "", message: "" });
-                }}
-                className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors mr-4"
-              >
-                新しい問い合わせを送信
-              </button>
-              <a 
-                href="/"
-                className="inline-block border border-gray-300 text-gray-700 px-6 py-3 rounded-lg hover:bg-gray-50 transition-colors"
-              >
-                トップページに戻る
-              </a>
             </div>
-          </div>
-        </section>
-        <Footer />
-      </div>
+          </section>
+          <Footer />
+        </div>
+      </PageTransition>
     );
   }
 
   return (
-    <div className="min-h-screen">
-      <Header />
-      {/* ヘッダー */}
-      <section className="bg-blue-600 text-white py-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
-            お問い合わせ
-          </h1>
-          <p className="text-xl text-center opacity-90">
-            お気軽にご相談ください。初回相談は完全無料です。
-          </p>
-        </div>
-      </section>
+    <PageTransition>
+      <div className="min-h-screen">
+        <Header />
+        {/* ヘッダー */}
+        <section className="bg-blue-600 text-white py-16">
+          <div className="container mx-auto px-4">
+            <FadeInUp>
+              <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
+                お問い合わせ
+              </h1>
+            </FadeInUp>
+            <FadeInUp delay={0.2}>
+              <p className="text-xl text-center opacity-90">
+                お気軽にご相談ください。初回相談は完全無料です。
+              </p>
+            </FadeInUp>
+          </div>
+        </section>
 
-      {/* フォームセクション */}
-      <section className="py-16">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-12">
-              {/* お問い合わせフォーム */}
-              <div>
-                <h2 className="text-2xl font-bold mb-6">お問い合わせフォーム</h2>
+        {/* フォームセクション */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid md:grid-cols-2 gap-12">
+                {/* お問い合わせフォーム */}
+                <FadeInLeft>
+                  <div>
+                    <h2 className="text-2xl font-bold mb-6">お問い合わせフォーム</h2>
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
@@ -168,19 +196,23 @@ export default function Contact() {
                     />
                   </div>
                   
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-                  >
-                    {isSubmitting ? "送信中..." : "無料相談を申し込む"}
-                  </button>
-                </form>
-              </div>
-              
-              {/* お問い合わせ情報 */}
-              <div>
-                <h2 className="text-2xl font-bold mb-6">お問い合わせについて</h2>
+                    <PulseButton>
+                      <button
+                        type="submit"
+                        disabled={isSubmitting}
+                        className="w-full bg-blue-600 text-white py-4 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                      >
+                        {isSubmitting ? "送信中..." : "無料相談を申し込む"}
+                      </button>
+                    </PulseButton>
+                  </form>
+                  </div>
+                </FadeInLeft>
+                
+                {/* お問い合わせ情報 */}
+                <FadeInRight>
+                  <div>
+                    <h2 className="text-2xl font-bold mb-6">お問い合わせについて</h2>
                 
                 <div className="bg-green-50 border border-green-200 rounded-lg p-6 mb-6">
                   <h3 className="font-semibold text-green-800 mb-3">初回相談は完全無料</h3>
@@ -242,58 +274,68 @@ export default function Contact() {
                     <li>• どのシステムを選べばいいかわからない</li>
                     <li>• 以前の開発で失敗したのでリベンジしたい</li>
                   </ul>
-                </div>
+                    </div>
+                  </div>
+                </FadeInRight>
               </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* その他の連絡方法 */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold mb-8">その他の連絡方法</h2>
-            <p className="text-gray-600 mb-8">
-              フォーム以外でも、お気軽にご連絡ください
-            </p>
-            
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-lg p-6 shadow-md">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl">📧</span>
-                </div>
-                <h3 className="text-xl font-semibold mb-2">メール</h3>
-                <p className="text-gray-600 mb-4">
-                  直接メールでもご相談を承っております
+        {/* その他の連絡方法 */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <FadeInUp>
+                <h2 className="text-3xl font-bold mb-8">その他の連絡方法</h2>
+              </FadeInUp>
+              <FadeInUp delay={0.2}>
+                <p className="text-gray-600 mb-8">
+                  フォーム以外でも、お気軽にご連絡ください
                 </p>
-                <a 
-                  href="mailto:info@plus2system.com"
-                  className="text-blue-600 hover:text-blue-800 font-medium"
-                >
-                  info@plus2system.com
-                </a>
-              </div>
+              </FadeInUp>
               
-              <div className="bg-white rounded-lg p-6 shadow-md">
-                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl">📞</span>
-                </div>
-                <h3 className="text-xl font-semibold mb-2">お電話</h3>
-                <p className="text-gray-600 mb-4">
-                  緊急時やご質問がある場合はお気軽に
-                </p>
-                <p className="text-green-600 font-medium">
-                  平日 9:00-18:00<br />
-                  ※事前にメールでご連絡いただけるとスムーズです
-                </p>
-              </div>
+              <StaggerContainer className="grid md:grid-cols-2 gap-6">
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg p-6 shadow-md h-full">
+                    <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <span className="text-2xl">📧</span>
+                    </div>
+                    <h3 className="text-xl font-semibold mb-2">メール</h3>
+                    <p className="text-gray-600 mb-4">
+                      直接メールでもご相談を承っております
+                    </p>
+                    <a 
+                      href="mailto:info@plus2system.com"
+                      className="text-blue-600 hover:text-blue-800 font-medium"
+                    >
+                      info@plus2system.com
+                    </a>
+                  </ScaleOnHover>
+                </StaggerItem>
+                
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg p-6 shadow-md h-full">
+                    <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <span className="text-2xl">📞</span>
+                    </div>
+                    <h3 className="text-xl font-semibold mb-2">お電話</h3>
+                    <p className="text-gray-600 mb-4">
+                      緊急時やご質問がある場合はお気軽に
+                    </p>
+                    <p className="text-green-600 font-medium">
+                      平日 9:00-18:00<br />
+                      ※事前にメールでご連絡いただけるとスムーズです
+                    </p>
+                  </ScaleOnHover>
+                </StaggerItem>
+              </StaggerContainer>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </PageTransition>
   );
 }

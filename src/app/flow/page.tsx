@@ -1,65 +1,78 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PageTransition from "@/components/animations/PageTransition";
+import FadeInUp from "@/components/animations/FadeInUp";
+import StaggerContainer from "@/components/animations/StaggerContainer";
+import StaggerItem from "@/components/animations/StaggerItem";
+import ScaleOnHover from "@/components/animations/ScaleOnHover";
+import PulseButton from "@/components/animations/PulseButton";
 
 export default function Flow() {
   return (
-    <div className="min-h-screen">
-      <Header />
-      {/* ヘッダー */}
-      <section className="bg-blue-600 text-white py-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
-            ご相談〜開発の流れ
-          </h1>
-          <p className="text-xl text-center opacity-90">
-            安心してお任せいただけるよう、明確なプロセスでサポートします
-          </p>
-        </div>
-      </section>
+    <PageTransition>
+      <div className="min-h-screen">
+        <Header />
+        {/* ヘッダー */}
+        <section className="bg-blue-600 text-white py-16">
+          <div className="container mx-auto px-4">
+            <FadeInUp>
+              <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
+                ご相談〜開発の流れ
+              </h1>
+            </FadeInUp>
+            <FadeInUp delay={0.2}>
+              <p className="text-xl text-center opacity-90">
+                安心してお任せいただけるよう、明確なプロセスでサポートします
+              </p>
+            </FadeInUp>
+          </div>
+        </section>
 
-      {/* メインフロー */}
-      <section className="py-16">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <div className="space-y-12">
-              {/* ステップ1 */}
-              <div className="flex items-start">
-                <div className="flex-shrink-0 mr-8">
-                  <div className="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center">
-                    <span className="text-xl font-bold">1</span>
-                  </div>
-                  <div className="w-1 h-24 bg-blue-200 mx-auto mt-4"></div>
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold mb-4">ヒアリング</h3>
-                  <div className="bg-blue-50 rounded-lg p-6">
-                    <h4 className="font-semibold mb-3">🎯 実施内容</h4>
-                    <ul className="space-y-2 mb-4">
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2 mt-1">•</span>
-                        <span>現在の業務フローと課題の詳細ヒアリング</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2 mt-1">•</span>
-                        <span>理想的な業務状態・目標の明確化</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2 mt-1">•</span>
-                        <span>予算感・スケジュール希望の確認</span>
-                      </li>
-                      <li className="flex items-start">
-                        <span className="text-blue-600 mr-2 mt-1">•</span>
-                        <span>技術的な制約・要件の整理</span>
-                      </li>
-                    </ul>
-                    <div className="flex items-center justify-between">
-                      <span className="text-sm text-blue-600 font-medium">所要時間: 60-90分</span>
-                      <span className="text-sm text-blue-600 font-medium">方法: オンライン or 対面</span>
+        {/* メインフロー */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <StaggerContainer className="space-y-12">
+                {/* ステップ1 */}
+                <StaggerItem>
+                  <div className="flex items-start">
+                    <div className="flex-shrink-0 mr-8">
+                      <div className="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center">
+                        <span className="text-xl font-bold">1</span>
+                      </div>
+                      <div className="w-1 h-24 bg-blue-200 mx-auto mt-4"></div>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-2xl font-bold mb-4">ヒアリング</h3>
+                      <div className="bg-blue-50 rounded-lg p-6">
+                        <h4 className="font-semibold mb-3">🎯 実施内容</h4>
+                        <ul className="space-y-2 mb-4">
+                          <li className="flex items-start">
+                            <span className="text-blue-600 mr-2 mt-1">•</span>
+                            <span>現在の業務フローと課題の詳細ヒアリング</span>
+                          </li>
+                          <li className="flex items-start">
+                            <span className="text-blue-600 mr-2 mt-1">•</span>
+                            <span>理想的な業務状態・目標の明確化</span>
+                          </li>
+                          <li className="flex items-start">
+                            <span className="text-blue-600 mr-2 mt-1">•</span>
+                            <span>予算感・スケジュール希望の確認</span>
+                          </li>
+                          <li className="flex items-start">
+                            <span className="text-blue-600 mr-2 mt-1">•</span>
+                            <span>技術的な制約・要件の整理</span>
+                          </li>
+                        </ul>
+                        <div className="flex items-center justify-between">
+                          <span className="text-sm text-blue-600 font-medium">所要時間: 60-90分</span>
+                          <span className="text-sm text-blue-600 font-medium">方法: オンライン or 対面</span>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </div>
+                </StaggerItem>
 
               {/* ステップ2 */}
               <div className="flex items-start">
@@ -211,26 +224,29 @@ export default function Flow() {
                   </div>
                 </div>
               </div>
+              </StaggerContainer>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* プロジェクト規模別の期間目安 */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-center mb-12">プロジェクト規模別の期間目安</h2>
-            
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-white rounded-lg shadow-md p-6">
-                <div className="text-center mb-4">
-                  <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <span className="text-2xl">🚀</span>
-                  </div>
-                  <h3 className="text-xl font-semibold">小規模プロジェクト</h3>
-                  <p className="text-gray-500">~30万円程度</p>
-                </div>
+        {/* プロジェクト規模別の期間目安 */}
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <FadeInUp>
+                <h2 className="text-3xl font-bold text-center mb-12">プロジェクト規模別の期間目安</h2>
+              </FadeInUp>
+              
+              <StaggerContainer className="grid md:grid-cols-3 gap-8">
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 h-full">
+                    <div className="text-center mb-4">
+                      <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span className="text-2xl">🚀</span>
+                      </div>
+                      <h3 className="text-xl font-semibold">小規模プロジェクト</h3>
+                      <p className="text-gray-500">~30万円程度</p>
+                    </div>
                 <div className="space-y-3">
                   <div className="flex justify-between">
                     <span className="text-gray-600">ヒアリング</span>
@@ -248,14 +264,16 @@ export default function Flow() {
                     <span className="text-gray-600">テスト・納品</span>
                     <span className="text-sm font-medium">3-5日</span>
                   </div>
-                  <div className="border-t pt-3 flex justify-between font-semibold">
-                    <span>合計期間</span>
-                    <span className="text-green-600">3-4週間</span>
+                    <div className="border-t pt-3 flex justify-between font-semibold">
+                      <span>合計期間</span>
+                      <span className="text-green-600">3-4週間</span>
+                    </div>
                   </div>
-                </div>
-              </div>
-              
-              <div className="bg-white rounded-lg shadow-md p-6 border-2 border-blue-200">
+                  </ScaleOnHover>
+                </StaggerItem>
+                
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 border-2 border-blue-200 h-full">
                 <div className="text-center mb-4">
                   <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">⚖️</span>
@@ -285,12 +303,14 @@ export default function Flow() {
                     <span className="text-blue-600">2-3ヶ月</span>
                   </div>
                 </div>
-                <div className="mt-4 bg-blue-50 p-3 rounded text-center">
-                  <span className="text-sm text-blue-800 font-medium">人気プラン</span>
-                </div>
-              </div>
-              
-              <div className="bg-white rounded-lg shadow-md p-6">
+                    <div className="mt-4 bg-blue-50 p-3 rounded text-center">
+                      <span className="text-sm text-blue-800 font-medium">人気プラン</span>
+                    </div>
+                  </ScaleOnHover>
+                </StaggerItem>
+                
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 h-full">
                 <div className="text-center mb-4">
                   <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">🏗️</span>
@@ -315,33 +335,40 @@ export default function Flow() {
                     <span className="text-gray-600">テスト・納品</span>
                     <span className="text-sm font-medium">2-4週間</span>
                   </div>
-                  <div className="border-t pt-3 flex justify-between font-semibold">
-                    <span>合計期間</span>
-                    <span className="text-purple-600">4-8ヶ月</span>
+                    <div className="border-t pt-3 flex justify-between font-semibold">
+                      <span>合計期間</span>
+                      <span className="text-purple-600">4-8ヶ月</span>
+                    </div>
                   </div>
-                </div>
-              </div>
+                  </ScaleOnHover>
+                </StaggerItem>
+              </StaggerContainer>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* よくある質問 */}
-      <section className="py-16">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-center mb-12">開発の流れに関するよくある質問</h2>
-            
-            <div className="space-y-4">
-              <details className="bg-white rounded-lg shadow-md">
-                <summary className="p-6 cursor-pointer font-semibold hover:bg-gray-50">
-                  途中で仕様変更はできますか？
-                </summary>
-                <div className="px-6 pb-6 text-gray-600">
-                  <p>はい、可能です。ただし、開発の進捗状況により追加費用や期間延長が発生する場合があります。
-                  軽微な変更であれば柔軟に対応いたしますが、大幅な変更の場合は事前にお見積もりをお出しします。</p>
-                </div>
-              </details>
+        {/* よくある質問 */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <FadeInUp>
+                <h2 className="text-3xl font-bold text-center mb-12">開発の流れに関するよくある質問</h2>
+              </FadeInUp>
+              
+              <StaggerContainer className="space-y-4">
+                <StaggerItem>
+                  <ScaleOnHover className="bg-white rounded-lg shadow-md">
+                    <details>
+                      <summary className="p-6 cursor-pointer font-semibold hover:bg-gray-50">
+                        途中で仕様変更はできますか？
+                      </summary>
+                      <div className="px-6 pb-6 text-gray-600">
+                        <p>はい、可能です。ただし、開発の進捗状況により追加費用や期間延長が発生する場合があります。
+                        軽微な変更であれば柔軟に対応いたしますが、大幅な変更の場合は事前にお見積もりをお出しします。</p>
+                      </div>
+                    </details>
+                  </ScaleOnHover>
+                </StaggerItem>
               
               <details className="bg-white rounded-lg shadow-md">
                 <summary className="p-6 cursor-pointer font-semibold hover:bg-gray-50">
@@ -385,34 +412,43 @@ export default function Flow() {
                   機能追加のご相談も随時承っております。</p>
                 </div>
               </details>
+              </StaggerContainer>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* CTA */}
-      <section className="py-16 bg-blue-50">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">まずはお気軽にご相談ください</h2>
-          <p className="text-xl text-gray-600 mb-8">
-            どんな小さなプロジェクトでも、丁寧にヒアリングからサポートいたします。
-          </p>
-          <Link 
-            href="/contact"
-            className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
-          >
-            無料相談を申し込む
-          </Link>
-          <Link 
-            href="/services"
-            className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
-          >
-            サービス一覧を見る
-          </Link>
-        </div>
-      </section>
+        {/* CTA */}
+        <section className="py-16 bg-blue-50">
+          <div className="container mx-auto px-4 text-center">
+            <FadeInUp>
+              <h2 className="text-3xl font-bold mb-4">まずはお気軽にご相談ください</h2>
+            </FadeInUp>
+            <FadeInUp delay={0.2}>
+              <p className="text-xl text-gray-600 mb-8">
+                どんな小さなプロジェクトでも、丁寧にヒアリングからサポートいたします。
+              </p>
+            </FadeInUp>
+            <FadeInUp delay={0.4}>
+              <PulseButton>
+                <Link 
+                  href="/contact"
+                  className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
+                >
+                  無料相談を申し込む
+                </Link>
+              </PulseButton>
+              <Link 
+                href="/services"
+                className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
+              >
+                サービス一覧を見る
+              </Link>
+            </FadeInUp>
+          </div>
+        </section>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </PageTransition>
   );
 }
