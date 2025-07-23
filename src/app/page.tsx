@@ -7,7 +7,7 @@ import FadeInUp from "@/components/animations/FadeInUp";
 import StaggerContainer from "@/components/animations/StaggerContainer";
 import StaggerItem from "@/components/animations/StaggerItem";
 import ScaleOnHover from "@/components/animations/ScaleOnHover";
-import PulseButton from "@/components/animations/PulseButton";
+import Button from "@/components/animations/Button";
 
 export default function Home() {
   return (
@@ -24,17 +24,17 @@ export default function Home() {
             </svg>
             
             {/* Computer.svg - 左下に配置 */}
-            <div className="absolute bottom-4 right-8 md:bottom-[-30%] md:right-[5%]">
-              <img src="/top/Computer.svg" alt="" className="w-24 h-24 md:w-100 md:h-100" />
+            <div className="absolute bottom-[-5%] right-[-15%] md:bottom-[-30%] md:right-[5%]">
+              <img src="/top/Computer.svg" alt="" className="w-70 h-70 md:w-100 md:h-100" />
             </div>
             
             {/* man_with_documents.svg - Computer.svgの右側（右下）に配置 */}
-            <div className="absolute bottom-4 right-4 md:bottom-[-40%] md:right-[15%]">
-              <img src="/top/man_with_documents.svg" alt="" className="w-32 h-32 md:w-140 md:h-140" />
+            <div className="absolute bottom-[-10%] right-[5%] md:bottom-[-40%] md:right-[15%]">
+              <img src="/top/man_with_documents.svg" alt="" className="w-90 h-90 md:w-140 md:h-140" />
             </div>
             
             <div className="absolute inset-0">
-              <div className="absolute inset-8 bg-blue-900/70 "></div>
+              <div className="absolute inset-y-12 inset-x-0 bg-blue-900/70"></div>
             </div>
           </div>
           
@@ -55,14 +55,14 @@ export default function Home() {
               </p>
             </FadeInUp>
             <FadeInUp delay={2.5}>
-              <PulseButton>
+              <Button>
                 <Link 
                   href="/contact"
                   className="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors"
                 >
                   無料で相談する
                 </Link>
-              </PulseButton>
+              </Button>
             </FadeInUp>
           </div>
         </section>

@@ -10,7 +10,7 @@ import FadeInRight from "@/components/animations/FadeInRight";
 import StaggerContainer from "@/components/animations/StaggerContainer";
 import StaggerItem from "@/components/animations/StaggerItem";
 import ScaleOnHover from "@/components/animations/ScaleOnHover";
-import PulseButton from "@/components/animations/PulseButton";
+import Button from "@/components/animations/Button";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -76,7 +76,7 @@ export default function Contact() {
                   </div>
                 </FadeInUp>
                 <FadeInUp delay={0.8}>
-                  <PulseButton>
+                  <Button>
                     <button 
                       onClick={() => {
                         setIsSubmitted(false);
@@ -86,7 +86,7 @@ export default function Contact() {
                     >
                       新しい問い合わせを送信
                     </button>
-                  </PulseButton>
+                  </Button>
                   <a 
                     href="/"
                     className="inline-block border border-gray-300 text-gray-700 px-6 py-3 rounded-lg hover:bg-gray-50 transition-colors"
@@ -196,7 +196,7 @@ export default function Contact() {
                     />
                   </div>
                   
-                    <PulseButton>
+                    <Button>
                       <button
                         type="submit"
                         disabled={isSubmitting}
@@ -204,7 +204,7 @@ export default function Contact() {
                       >
                         {isSubmitting ? "送信中..." : "無料相談を申し込む"}
                       </button>
-                    </PulseButton>
+                    </Button>
                   </form>
                   </div>
                 </FadeInLeft>

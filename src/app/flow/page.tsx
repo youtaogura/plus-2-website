@@ -6,7 +6,7 @@ import FadeInUp from "@/components/animations/FadeInUp";
 import StaggerContainer from "@/components/animations/StaggerContainer";
 import StaggerItem from "@/components/animations/StaggerItem";
 import ScaleOnHover from "@/components/animations/ScaleOnHover";
-import PulseButton from "@/components/animations/PulseButton";
+import Button from "@/components/animations/Button";
 
 export default function Flow() {
   return (
@@ -429,14 +429,14 @@ export default function Flow() {
               </p>
             </FadeInUp>
             <FadeInUp delay={0.4}>
-              <PulseButton>
+              <Button>
                 <Link 
                   href="/contact"
                   className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
                 >
                   無料相談を申し込む
                 </Link>
-              </PulseButton>
+              </Button>
               <Link 
                 href="/services"
                 className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
