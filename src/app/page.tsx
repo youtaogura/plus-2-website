@@ -15,8 +15,31 @@ export default function Home() {
       <div className="min-h-screen">
         <Header />
         {/* ヒーローセクション */}
-        <section className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
-          <div className="container mx-auto px-4 text-center">
+        <section className="relative text-white py-20 overflow-hidden bg-blue-900">
+          {/* SVG背景 */}
+          <div className="absolute inset-0 z-0">
+            {/* 背景SVG - セクション全体に収める */}
+            <svg className="absolute inset-0 w-full h-full" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+              <image href="/top/bg-15.svg" x="0" y="0" width="1200" height="600"/>
+            </svg>
+            
+            {/* Computer.svg - 左下に配置 */}
+            <div className="absolute bottom-4 right-8 md:bottom-[-30%] md:right-[5%]">
+              <img src="/top/Computer.svg" alt="" className="w-24 h-24 md:w-100 md:h-100" />
+            </div>
+            
+            {/* man_with_documents.svg - Computer.svgの右側（右下）に配置 */}
+            <div className="absolute bottom-4 right-4 md:bottom-[-40%] md:right-[15%]">
+              <img src="/top/man_with_documents.svg" alt="" className="w-32 h-32 md:w-140 md:h-140" />
+            </div>
+            
+            <div className="absolute inset-0">
+              <div className="absolute inset-8 bg-blue-900/70 "></div>
+            </div>
+          </div>
+          
+          {/* コンテンツ */}
+          <div className="container mx-auto px-4 text-center relative z-10">
             <TypeWriter 
               text="その IT 化、無理だと思っていませんか？"
               className="text-4xl md:text-6xl font-bold mb-6 block"
