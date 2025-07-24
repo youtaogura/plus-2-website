@@ -1,12 +1,12 @@
-import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import PageTransition from "@/components/animations/PageTransition";
-import FadeInUp from "@/components/animations/FadeInUp";
-import StaggerContainer from "@/components/animations/StaggerContainer";
-import StaggerItem from "@/components/animations/StaggerItem";
-import ScaleOnHover from "@/components/animations/ScaleOnHover";
-import Button from "@/components/animations/Button";
+import Link from 'next/link';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import PageTransition from '@/components/animations/PageTransition';
+import FadeInUp from '@/components/animations/FadeInUp';
+import StaggerContainer from '@/components/animations/StaggerContainer';
+import StaggerItem from '@/components/animations/StaggerItem';
+import ScaleOnHover from '@/components/animations/ScaleOnHover';
+import Button from '@/components/animations/Button';
 
 export default function Services() {
   return (
@@ -42,14 +42,18 @@ export default function Services() {
                         <div className="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
                           <span className="text-2xl">🛠️</span>
                         </div>
-                        <h2 className="text-2xl font-bold">業務効率化ツール開発</h2>
+                        <h2 className="text-2xl font-bold">
+                          業務効率化ツール開発
+                        </h2>
                       </div>
                       <p className="text-blue-100">
                         Excel や紙での手作業をWeb化・自動化
                       </p>
                     </div>
                     <div className="p-6">
-                      <h3 className="text-lg font-semibold mb-3">こんな課題を解決</h3>
+                      <h3 className="text-lg font-semibold mb-3">
+                        こんな課題を解決
+                      </h3>
                       <ul className="space-y-2 mb-6">
                         <li className="flex items-center text-gray-700">
                           <span className="text-green-500 mr-2">✓</span>
@@ -65,8 +69,10 @@ export default function Services() {
                         </li>
                       </ul>
                       <div className="flex justify-between items-center">
-                        <span className="text-sm text-gray-500">費用目安: 10万円〜</span>
-                        <Link 
+                        <span className="text-sm text-gray-500">
+                          費用目安: 10万円〜
+                        </span>
+                        <Link
                           href="/services/efficiency-tools"
                           className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors"
                         >
@@ -85,14 +91,18 @@ export default function Services() {
                         <div className="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
                           <span className="text-2xl">🚀</span>
                         </div>
-                        <h2 className="text-2xl font-bold">MVP開発・新規事業支援</h2>
+                        <h2 className="text-2xl font-bold">
+                          MVP開発・新規事業支援
+                        </h2>
                       </div>
                       <p className="text-green-100">
                         アイデアを素早く形に。最小構成でスピード検証
                       </p>
                     </div>
                     <div className="p-6">
-                      <h3 className="text-lg font-semibold mb-3">サービス内容</h3>
+                      <h3 className="text-lg font-semibold mb-3">
+                        サービス内容
+                      </h3>
                       <ul className="space-y-2 mb-6">
                         <li className="flex items-center text-gray-700">
                           <span className="text-green-500 mr-2">✓</span>
@@ -108,8 +118,10 @@ export default function Services() {
                         </li>
                       </ul>
                       <div className="flex justify-between items-center">
-                        <span className="text-sm text-gray-500">費用目安: 30万円〜</span>
-                        <Link 
+                        <span className="text-sm text-gray-500">
+                          費用目安: 30万円〜
+                        </span>
+                        <Link
                           href="/services/mvp-dev"
                           className="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition-colors"
                         >
@@ -128,7 +140,9 @@ export default function Services() {
                         <div className="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
                           <span className="text-2xl">📱</span>
                         </div>
-                        <h2 className="text-2xl font-bold">モバイルアプリ開発</h2>
+                        <h2 className="text-2xl font-bold">
+                          モバイルアプリ開発
+                        </h2>
                       </div>
                       <p className="text-purple-100">
                         iOS・Android対応のモバイルアプリケーション開発
@@ -151,8 +165,10 @@ export default function Services() {
                         </li>
                       </ul>
                       <div className="flex justify-between items-center">
-                        <span className="text-sm text-gray-500">費用目安: 50万円〜</span>
-                        <Link 
+                        <span className="text-sm text-gray-500">
+                          費用目安: 50万円〜
+                        </span>
+                        <Link
                           href="/services/mobile-dev"
                           className="bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition-colors"
                         >
@@ -194,8 +210,10 @@ export default function Services() {
                         </li>
                       </ul>
                       <div className="flex justify-between items-center">
-                        <span className="text-sm text-gray-500">費用目安: 20万円〜</span>
-                        <Link 
+                        <span className="text-sm text-gray-500">
+                          費用目安: 20万円〜
+                        </span>
+                        <Link
                           href="/services/legacy-support"
                           className="bg-orange-600 text-white px-4 py-2 rounded hover:bg-orange-700 transition-colors"
                         >
@@ -214,7 +232,9 @@ export default function Services() {
                         <div className="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center mr-4">
                           <span className="text-2xl">🤝</span>
                         </div>
-                        <h2 className="text-2xl font-bold">AI・新規アイデア相談</h2>
+                        <h2 className="text-2xl font-bold">
+                          AI・新規アイデア相談
+                        </h2>
                       </div>
                       <p className="text-yellow-100">
                         「何から始めれば？」を一緒に考えます
@@ -223,7 +243,9 @@ export default function Services() {
                     <div className="p-6">
                       <div className="grid md:grid-cols-2 gap-6">
                         <div>
-                          <h3 className="text-lg font-semibold mb-3">相談内容</h3>
+                          <h3 className="text-lg font-semibold mb-3">
+                            相談内容
+                          </h3>
                           <ul className="space-y-2">
                             <li className="flex items-center text-gray-700">
                               <span className="text-green-500 mr-2">✓</span>
@@ -240,7 +262,9 @@ export default function Services() {
                           </ul>
                         </div>
                         <div>
-                          <h3 className="text-lg font-semibold mb-3">サポート体制</h3>
+                          <h3 className="text-lg font-semibold mb-3">
+                            サポート体制
+                          </h3>
                           <ul className="space-y-2">
                             <li className="flex items-center text-gray-700">
                               <span className="text-green-500 mr-2">✓</span>
@@ -258,8 +282,10 @@ export default function Services() {
                         </div>
                       </div>
                       <div className="flex justify-between items-center mt-6">
-                        <span className="text-sm text-gray-500">初回相談: 無料</span>
-                        <Link 
+                        <span className="text-sm text-gray-500">
+                          初回相談: 無料
+                        </span>
+                        <Link
                           href="/services/idea-consulting"
                           className="bg-yellow-600 text-white px-4 py-2 rounded hover:bg-yellow-700 transition-colors"
                         >
@@ -278,7 +304,9 @@ export default function Services() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4 text-center">
             <FadeInUp>
-              <h2 className="text-3xl font-bold mb-4">どのサービスが最適かわからない方へ</h2>
+              <h2 className="text-3xl font-bold mb-4">
+                どのサービスが最適かわからない方へ
+              </h2>
             </FadeInUp>
             <FadeInUp delay={0.2}>
               <p className="text-xl text-gray-600 mb-8">
@@ -287,7 +315,7 @@ export default function Services() {
             </FadeInUp>
             <FadeInUp delay={0.4}>
               <Button>
-                <Link 
+                <Link
                   href="/contact"
                   className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors"
                 >

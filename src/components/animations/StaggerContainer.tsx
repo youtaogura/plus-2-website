@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import { motion } from "framer-motion";
-import { ReactNode } from "react";
+import { motion } from 'framer-motion';
+import { ReactNode } from 'react';
 
 interface StaggerContainerProps {
   children: ReactNode;
@@ -9,23 +9,23 @@ interface StaggerContainerProps {
   className?: string;
 }
 
-export default function StaggerContainer({ 
-  children, 
+export default function StaggerContainer({
+  children,
   staggerDelay = 0.1,
-  className = ""
+  className = '',
 }: StaggerContainerProps) {
   return (
     <motion.div
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-100px" }}
+      viewport={{ once: true, margin: '-100px' }}
       variants={{
         hidden: {},
         visible: {
           transition: {
-            staggerChildren: staggerDelay
-          }
-        }
+            staggerChildren: staggerDelay,
+          },
+        },
       }}
       className={className}
     >

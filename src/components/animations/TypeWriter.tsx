@@ -1,6 +1,6 @@
-"use client";
+'use client';
 
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
 
 interface TypeWriterProps {
   text: string;
@@ -8,10 +8,10 @@ interface TypeWriterProps {
   className?: string;
 }
 
-export default function TypeWriter({ 
-  text, 
+export default function TypeWriter({
+  text,
   delay = 0,
-  className = ""
+  className = '',
 }: TypeWriterProps) {
   const letters = Array.from(text);
 
@@ -19,8 +19,8 @@ export default function TypeWriter({
     hidden: { opacity: 0 },
     visible: (i = 1) => ({
       opacity: 1,
-      transition: { staggerChildren: 0.03, delayChildren: delay }
-    })
+      transition: { staggerChildren: 0.03, delayChildren: delay },
+    }),
   };
 
   const child = {
@@ -28,20 +28,20 @@ export default function TypeWriter({
       opacity: 1,
       y: 0,
       transition: {
-        type: "spring",
+        type: 'spring',
         damping: 12,
-        stiffness: 200
-      }
+        stiffness: 200,
+      },
     },
     hidden: {
       opacity: 0,
       y: 20,
       transition: {
-        type: "spring",
+        type: 'spring',
         damping: 12,
-        stiffness: 200
-      }
-    }
+        stiffness: 200,
+      },
+    },
   };
 
   return (

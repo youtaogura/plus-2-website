@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import { motion } from "framer-motion";
-import { ReactNode } from "react";
+import { motion } from 'framer-motion';
+import { ReactNode } from 'react';
 
 interface FadeInUpProps {
   children: ReactNode;
@@ -10,21 +10,21 @@ interface FadeInUpProps {
   className?: string;
 }
 
-export default function FadeInUp({ 
-  children, 
-  delay = 0, 
+export default function FadeInUp({
+  children,
+  delay = 0,
   duration = 0.6,
-  className = ""
+  className = '',
 }: FadeInUpProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{ 
-        duration, 
+      viewport={{ once: true, margin: '-100px' }}
+      transition={{
+        duration,
         delay,
-        ease: [0.25, 0.25, 0.25, 0.75]
+        ease: [0.25, 0.25, 0.25, 0.75],
       }}
       className={className}
     >

@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import { motion, useMotionValue, useTransform, animate } from "framer-motion";
-import { useEffect } from "react";
+import { motion, useMotionValue, useTransform, animate } from 'framer-motion';
+import { useEffect } from 'react';
 
 interface CountUpProps {
   from: number;
@@ -11,12 +11,12 @@ interface CountUpProps {
   suffix?: string;
 }
 
-export default function CountUp({ 
-  from, 
-  to, 
+export default function CountUp({
+  from,
+  to,
   duration = 2,
-  className = "",
-  suffix = ""
+  className = '',
+  suffix = '',
 }: CountUpProps) {
   const count = useMotionValue(from);
   const rounded = useTransform(count, (latest) => Math.round(latest));

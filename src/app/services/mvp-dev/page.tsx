@@ -1,6 +1,6 @@
-import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Link from 'next/link';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 
 export default function MVPDev() {
   return (
@@ -47,8 +47,10 @@ export default function MVPDev() {
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-center mb-12">MVPのメリット</h2>
-            
+            <h2 className="text-3xl font-bold text-center mb-12">
+              MVPのメリット
+            </h2>
+
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="bg-white p-6 rounded-lg text-center">
                 <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -59,7 +61,7 @@ export default function MVPDev() {
                   必要最小限の機能のみ実装するため、初期投資を大幅に削減
                 </p>
               </div>
-              
+
               <div className="bg-white p-6 rounded-lg text-center">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-2xl">⚡</span>
@@ -69,7 +71,7 @@ export default function MVPDev() {
                   1-2ヶ月で市場投入可能。競合より早くユーザーを獲得
                 </p>
               </div>
-              
+
               <div className="bg-white p-6 rounded-lg text-center">
                 <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-2xl">📊</span>
@@ -79,7 +81,7 @@ export default function MVPDev() {
                   実際のユーザー行動データを早期に収集し、改善に活用
                 </p>
               </div>
-              
+
               <div className="bg-white p-6 rounded-lg text-center">
                 <div className="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <span className="text-2xl">🎯</span>
@@ -98,8 +100,10 @@ export default function MVPDev() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-center mb-12">サービス内容</h2>
-            
+            <h2 className="text-3xl font-bold text-center mb-12">
+              サービス内容
+            </h2>
+
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white border-2 border-green-200 rounded-lg p-6">
                 <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
@@ -113,7 +117,7 @@ export default function MVPDev() {
                   <li>• ビジネスモデル設計</li>
                 </ul>
               </div>
-              
+
               <div className="bg-white border-2 border-green-200 rounded-lg p-6">
                 <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
                   <span className="text-xl">⚡</span>
@@ -126,7 +130,7 @@ export default function MVPDev() {
                   <li>• 継続的デプロイ</li>
                 </ul>
               </div>
-              
+
               <div className="bg-white border-2 border-green-200 rounded-lg p-6">
                 <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
                   <span className="text-xl">📈</span>
@@ -149,7 +153,7 @@ export default function MVPDev() {
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">開発事例</h2>
-            
+
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="p-6">
@@ -158,8 +162,12 @@ export default function MVPDev() {
                       <span className="text-2xl">🎓</span>
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold">オンライン学習プラットフォーム</h3>
-                      <span className="text-gray-500">教育系スタートアップ様</span>
+                      <h3 className="text-xl font-semibold">
+                        オンライン学習プラットフォーム
+                      </h3>
+                      <span className="text-gray-500">
+                        教育系スタートアップ様
+                      </span>
                     </div>
                   </div>
                   <p className="text-gray-600 mb-4">
@@ -169,12 +177,13 @@ export default function MVPDev() {
                   </p>
                   <div className="bg-blue-50 p-4 rounded">
                     <p className="text-sm text-blue-800">
-                      <strong>成果:</strong> 3ヶ月で月間アクティブユーザー5000名達成
+                      <strong>成果:</strong>{' '}
+                      3ヶ月で月間アクティブユーザー5000名達成
                     </p>
                   </div>
                 </div>
               </div>
-              
+
               <div className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="p-6">
                   <div className="flex items-center mb-4">
@@ -182,7 +191,9 @@ export default function MVPDev() {
                       <span className="text-2xl">🛒</span>
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold">地域特化ECサイト</h3>
+                      <h3 className="text-xl font-semibold">
+                        地域特化ECサイト
+                      </h3>
                       <span className="text-gray-500">地方創生事業様</span>
                     </div>
                   </div>
@@ -205,7 +216,9 @@ export default function MVPDev() {
                       <span className="text-2xl">💼</span>
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold">業務マッチングアプリ</h3>
+                      <h3 className="text-xl font-semibold">
+                        業務マッチングアプリ
+                      </h3>
                       <span className="text-gray-500">人材派遣業様</span>
                     </div>
                   </div>
@@ -215,7 +228,8 @@ export default function MVPDev() {
                   </p>
                   <div className="bg-purple-50 p-4 rounded">
                     <p className="text-sm text-purple-800">
-                      <strong>成果:</strong> マッチング成功率40%向上、利用企業200社突破
+                      <strong>成果:</strong>{' '}
+                      マッチング成功率40%向上、利用企業200社突破
                     </p>
                   </div>
                 </div>
@@ -228,7 +242,9 @@ export default function MVPDev() {
                       <span className="text-2xl">🏠</span>
                     </div>
                     <div>
-                      <h3 className="text-xl font-semibold">民泊管理システム</h3>
+                      <h3 className="text-xl font-semibold">
+                        民泊管理システム
+                      </h3>
                       <span className="text-gray-500">宿泊事業様</span>
                     </div>
                   </div>
@@ -253,34 +269,38 @@ export default function MVPDev() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">開発の流れ</h2>
-            
+
             <div className="space-y-8">
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">1</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">アイデア検証・企画</h3>
+                  <h3 className="text-xl font-semibold mb-2">
+                    アイデア検証・企画
+                  </h3>
                   <p className="text-gray-600">
                     ビジネスアイデアの市場性を検証し、MVP に含める機能を決定。
                     ユーザーストーリーと優先順位を明確化します。
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">2</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">プロトタイプ作成</h3>
+                  <h3 className="text-xl font-semibold mb-2">
+                    プロトタイプ作成
+                  </h3>
                   <p className="text-gray-600">
                     ワイヤーフレームとデザインモックアップを作成。
                     実際の画面イメージを確認しながら仕様を固めます。
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">3</span>
@@ -293,7 +313,7 @@ export default function MVPDev() {
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">4</span>
@@ -306,7 +326,7 @@ export default function MVPDev() {
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">5</span>
@@ -329,11 +349,13 @@ export default function MVPDev() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">費用感</h2>
-            
+
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white rounded-lg p-6 text-center">
                 <h3 className="text-xl font-semibold mb-2">ベーシック</h3>
-                <div className="text-3xl font-bold text-green-600 mb-4">30万円〜</div>
+                <div className="text-3xl font-bold text-green-600 mb-4">
+                  30万円〜
+                </div>
                 <ul className="text-sm text-gray-600 space-y-2">
                   <li>• 基本機能のみのMVP</li>
                   <li>• 簡単なユーザー管理</li>
@@ -341,7 +363,7 @@ export default function MVPDev() {
                   <li>• 1ヶ月サポート</li>
                 </ul>
               </div>
-              
+
               <div className="bg-green-600 text-white rounded-lg p-6 text-center transform scale-105">
                 <h3 className="text-xl font-semibold mb-2">スタンダード</h3>
                 <div className="text-3xl font-bold mb-4">50-80万円</div>
@@ -356,10 +378,12 @@ export default function MVPDev() {
                   人気プラン
                 </div>
               </div>
-              
+
               <div className="bg-white rounded-lg p-6 text-center">
                 <h3 className="text-xl font-semibold mb-2">プレミアム</h3>
-                <div className="text-3xl font-bold text-green-600 mb-4">100万円〜</div>
+                <div className="text-3xl font-bold text-green-600 mb-4">
+                  100万円〜
+                </div>
                 <ul className="text-sm text-gray-600 space-y-2">
                   <li>• フル機能MVP</li>
                   <li>• AI機能搭載</li>
@@ -369,7 +393,7 @@ export default function MVPDev() {
                 </ul>
               </div>
             </div>
-            
+
             <div className="text-center mt-8">
               <p className="text-gray-600 mb-4">
                 ※費用は機能要件により変動します。まずはアイデアをお聞かせください。
@@ -382,17 +406,19 @@ export default function MVPDev() {
       {/* CTA */}
       <section className="py-16">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">あなたのアイデアを形にしませんか？</h2>
+          <h2 className="text-3xl font-bold mb-4">
+            あなたのアイデアを形にしませんか？
+          </h2>
           <p className="text-xl text-gray-600 mb-8">
             まずはアイデアについてお聞かせください。市場性や実現可能性を一緒に検討いたします。
           </p>
-          <Link 
+          <Link
             href="/contact"
             className="inline-block bg-green-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-green-700 transition-colors mr-4"
           >
             無料相談を申し込む
           </Link>
-          <Link 
+          <Link
             href="/services"
             className="inline-block border-2 border-green-600 text-green-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-green-50 transition-colors"
           >

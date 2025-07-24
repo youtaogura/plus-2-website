@@ -1,6 +1,6 @@
-import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Link from 'next/link';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 
 export default function EfficiencyTools() {
   return (
@@ -27,49 +27,71 @@ export default function EfficiencyTools() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-center mb-12">こんな課題を解決します</h2>
-            
+            <h2 className="text-3xl font-bold text-center mb-12">
+              こんな課題を解決します
+            </h2>
+
             <div className="grid md:grid-cols-2 gap-12 mb-16">
               <div className="bg-red-50 p-8 rounded-lg">
-                <h3 className="text-2xl font-semibold mb-6 text-red-800">現在の課題</h3>
+                <h3 className="text-2xl font-semibold mb-6 text-red-800">
+                  現在の課題
+                </h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="text-red-500 mr-3 mt-1">❌</span>
-                    <span className="text-gray-700">Excelファイルの共有・同期に時間がかかる</span>
+                    <span className="text-gray-700">
+                      Excelファイルの共有・同期に時間がかかる
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-red-500 mr-3 mt-1">❌</span>
-                    <span className="text-gray-700">手入力によるミスが頻繁に発生</span>
+                    <span className="text-gray-700">
+                      手入力によるミスが頻繁に発生
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-red-500 mr-3 mt-1">❌</span>
-                    <span className="text-gray-700">データの集計・分析に手間がかかる</span>
+                    <span className="text-gray-700">
+                      データの集計・分析に手間がかかる
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-red-500 mr-3 mt-1">❌</span>
-                    <span className="text-gray-700">複数人での同時編集ができない</span>
+                    <span className="text-gray-700">
+                      複数人での同時編集ができない
+                    </span>
                   </li>
                 </ul>
               </div>
-              
+
               <div className="bg-green-50 p-8 rounded-lg">
-                <h3 className="text-2xl font-semibold mb-6 text-green-800">Web化後の改善</h3>
+                <h3 className="text-2xl font-semibold mb-6 text-green-800">
+                  Web化後の改善
+                </h3>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="text-green-500 mr-3 mt-1">✅</span>
-                    <span className="text-gray-700">リアルタイムでの情報共有</span>
+                    <span className="text-gray-700">
+                      リアルタイムでの情報共有
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-green-500 mr-3 mt-1">✅</span>
-                    <span className="text-gray-700">入力チェック機能でミス防止</span>
+                    <span className="text-gray-700">
+                      入力チェック機能でミス防止
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-green-500 mr-3 mt-1">✅</span>
-                    <span className="text-gray-700">自動集計・レポート生成</span>
+                    <span className="text-gray-700">
+                      自動集計・レポート生成
+                    </span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-green-500 mr-3 mt-1">✅</span>
-                    <span className="text-gray-700">どこからでもアクセス可能</span>
+                    <span className="text-gray-700">
+                      どこからでもアクセス可能
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -83,7 +105,7 @@ export default function EfficiencyTools() {
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">導入事例</h2>
-            
+
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white rounded-lg shadow-md p-6">
                 <div className="flex items-center mb-4">
@@ -105,7 +127,7 @@ export default function EfficiencyTools() {
                   </p>
                 </div>
               </div>
-              
+
               <div className="bg-white rounded-lg shadow-md p-6">
                 <div className="flex items-center mb-4">
                   <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
@@ -122,7 +144,8 @@ export default function EfficiencyTools() {
                 </p>
                 <div className="bg-green-50 p-4 rounded">
                   <p className="text-sm text-green-800">
-                    <strong>効果:</strong> 在庫確認作業を90%削減、欠品リスクを大幅軽減
+                    <strong>効果:</strong>{' '}
+                    在庫確認作業を90%削減、欠品リスクを大幅軽減
                   </p>
                 </div>
               </div>
@@ -164,7 +187,8 @@ export default function EfficiencyTools() {
                 </p>
                 <div className="bg-orange-50 p-4 rounded">
                   <p className="text-sm text-orange-800">
-                    <strong>効果:</strong> 経営分析時間を75%短縮、迅速な意思決定が可能に
+                    <strong>効果:</strong>{' '}
+                    経営分析時間を75%短縮、迅速な意思決定が可能に
                   </p>
                 </div>
               </div>
@@ -178,7 +202,7 @@ export default function EfficiencyTools() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">開発の流れ</h2>
-            
+
             <div className="space-y-8">
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
@@ -187,25 +211,28 @@ export default function EfficiencyTools() {
                 <div>
                   <h3 className="text-xl font-semibold mb-2">現状ヒアリング</h3>
                   <p className="text-gray-600">
-                    現在の業務フローと課題を詳しくヒアリング。Excel ファイルや帳票類も確認し、
+                    現在の業務フローと課題を詳しくヒアリング。Excel
+                    ファイルや帳票類も確認し、
                     最適なシステム化の範囲を決定します。
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">2</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-semibold mb-2">システム設計・見積提示</h3>
+                  <h3 className="text-xl font-semibold mb-2">
+                    システム設計・見積提示
+                  </h3>
                   <p className="text-gray-600">
                     要件に基づいて画面設計とシステム構成を作成。明確な機能仕様書と
                     費用見積もりを提示します。
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">3</span>
@@ -218,7 +245,7 @@ export default function EfficiencyTools() {
                   </p>
                 </div>
               </div>
-              
+
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mr-6 flex-shrink-0">
                   <span className="font-bold">4</span>
@@ -241,18 +268,20 @@ export default function EfficiencyTools() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-12">費用感</h2>
-            
+
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-white rounded-lg p-6 text-center">
                 <h3 className="text-xl font-semibold mb-2">ライト</h3>
-                <div className="text-3xl font-bold text-blue-600 mb-4">10万円〜</div>
+                <div className="text-3xl font-bold text-blue-600 mb-4">
+                  10万円〜
+                </div>
                 <ul className="text-sm text-gray-600 space-y-2">
                   <li>• 簡単な入力フォーム</li>
                   <li>• 基本的な一覧表示</li>
                   <li>• CSV出力機能</li>
                 </ul>
               </div>
-              
+
               <div className="bg-blue-600 text-white rounded-lg p-6 text-center transform scale-105">
                 <h3 className="text-xl font-semibold mb-2">スタンダード</h3>
                 <div className="text-3xl font-bold mb-4">20-30万円</div>
@@ -266,10 +295,12 @@ export default function EfficiencyTools() {
                   人気プラン
                 </div>
               </div>
-              
+
               <div className="bg-white rounded-lg p-6 text-center">
                 <h3 className="text-xl font-semibold mb-2">プレミアム</h3>
-                <div className="text-3xl font-bold text-blue-600 mb-4">40万円〜</div>
+                <div className="text-3xl font-bold text-blue-600 mb-4">
+                  40万円〜
+                </div>
                 <ul className="text-sm text-gray-600 space-y-2">
                   <li>• 高度な検索・分析</li>
                   <li>• 外部API連携</li>
@@ -278,7 +309,7 @@ export default function EfficiencyTools() {
                 </ul>
               </div>
             </div>
-            
+
             <div className="text-center mt-8">
               <p className="text-gray-600 mb-4">
                 ※費用は機能や規模により変動します。詳細はお気軽にご相談ください。
@@ -291,17 +322,19 @@ export default function EfficiencyTools() {
       {/* CTA */}
       <section className="py-16">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">業務効率化を始めませんか？</h2>
+          <h2 className="text-3xl font-bold mb-4">
+            業務効率化を始めませんか？
+          </h2>
           <p className="text-xl text-gray-600 mb-8">
             まずは現在の課題をお聞かせください。最適なソリューションをご提案いたします。
           </p>
-          <Link 
+          <Link
             href="/contact"
             className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
           >
             無料相談を申し込む
           </Link>
-          <Link 
+          <Link
             href="/services"
             className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
           >

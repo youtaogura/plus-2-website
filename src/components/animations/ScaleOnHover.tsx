@@ -1,7 +1,7 @@
-"use client";
+'use client';
 
-import { motion } from "framer-motion";
-import { ReactNode } from "react";
+import { motion } from 'framer-motion';
+import { ReactNode } from 'react';
 
 interface ScaleOnHoverProps {
   children: ReactNode;
@@ -9,16 +9,16 @@ interface ScaleOnHoverProps {
   className?: string;
 }
 
-export default function ScaleOnHover({ 
-  children, 
+export default function ScaleOnHover({
+  children,
   scale = 1.05,
-  className = ""
+  className = '',
 }: ScaleOnHoverProps) {
   return (
     <motion.div
-      whileHover={{ 
+      whileHover={{
         scale,
-        transition: { duration: 0.2 }
+        transition: { duration: 0.2 },
       }}
       whileTap={{ scale: 0.95 }}
       className={className}
