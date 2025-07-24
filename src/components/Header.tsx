@@ -36,12 +36,12 @@ export default function Header() {
               サービス
             </Link>
 
-            <Link
+            {/* <Link
               href="/flow"
               className="text-gray-700 hover:text-violet-600 transition-colors"
             >
               開発の流れ
-            </Link>
+            </Link> */}
 
             <Link
               href="/contact"
@@ -101,13 +101,13 @@ export default function Header() {
                 サービス
               </Link>
 
-              <Link
+              {/* <Link
                 href="/flow"
                 className="text-gray-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 開発の流れ
-              </Link>
+              </Link> */}
 
               <Link
                 href="/faq"
