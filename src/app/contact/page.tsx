@@ -30,12 +30,27 @@ export default function Contact() {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // 実際のフォーム送信処理をここに実装
-    // 現在はダミーの遅延処理
-    await new Promise((resolve) => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
 
-    setIsSubmitted(true);
-    setIsSubmitting(false);
+      if (response.ok) {
+        setIsSubmitted(true);
+      } else {
+        const errorData = await response.json();
+        alert(`エラー: ${errorData.error}`);
+      }
+    } catch (error) {
+      console.error('送信エラー:', error);
+      alert('送信に失敗しました。しばらくしてから再度お試しください。');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (isSubmitted) {
