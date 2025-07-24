@@ -13,11 +13,11 @@ export default function Header() {
         <div className="flex justify-between items-center py-3">
           {/* ロゴ */}
           <Link href="/" className="flex items-center">
-            <div className="w-8 h-8 bg-violet-400 rounded-lg flex items-center justify-center mr-3">
+            {/* <div className="w-8 h-8 bg-violet-400 rounded-lg flex items-center justify-center mr-3">
               <span className="text-white font-bold text-sm">+2</span>
-            </div>
-            <span className="font-bold text-xl text-slate-900">
-              プラスツーシステム
+            </div> */}
+            <span className="font-extrabold text-3xl text-slate-700 hover:text-violet-600 transition-colors tracking-[-0px] font-audiowide">
+              PLUS 2 SYSTEM
             </span>
           </Link>
 

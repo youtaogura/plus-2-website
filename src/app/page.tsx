@@ -311,47 +311,6 @@ export default function Home() {
           </StaggerContainer>
         </div>
       </section>
-
-      {/* 想定事例ストーリー */}
-      <section className="py-16 relative">
-        <DecorativeBgText text="Case Studies" className="text-slate-50" />
-        <div className="container mx-auto px-4 relative z-1">
-          <FadeInUp>
-            <h2 className="text-3xl font-bold text-center mb-12">
-              ケーススタディ
-            </h2>
-          </FadeInUp>
-          <StaggerContainer className="grid md:grid-cols-2 gap-8">
-            <StaggerItem>
-              <div className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                <div className="p-6">
-                  <div className="w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                    <span className="text-2xl">🏥</span>
-                  </div>
-                  <h3 className="text-xl font-semibold mb-3">整体院様</h3>
-                  <p className="text-slate-600">
-                    紙の予約帳をやめてWeb予約システムに切り替え。患者様の利便性向上と予約管理の効率化を実現。
-                  </p>
-                </div>
-              </div>
-            </StaggerItem>
-
-            <StaggerItem>
-              <div className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                <div className="p-6">
-                  <div className="w-16 h-16 bg-violet-100 rounded-lg flex items-center justify-center mb-4">
-                    <span className="text-2xl">📋</span>
-                  </div>
-                  <h3 className="text-xl font-semibold mb-3">中小企業様</h3>
-                  <p className="text-slate-600">
-                    Excelベースの顧客管理をWebアプリ化。複数名での同時利用とデータの一元管理を実現。
-                  </p>
-                </div>
-              </div>
-            </StaggerItem>
-          </StaggerContainer>
-        </div>
-      </section>
     </>
   );
 }
