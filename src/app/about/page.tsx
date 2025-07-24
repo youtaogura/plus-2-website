@@ -10,7 +10,9 @@ export default function About() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <FadeInUp delay={0.01}>
-              <h2 className="text-5xl font-bold mb-12 text-center">会社情報</h2>
+              <h1 className="text-4xl md:text-3xl font-bold text-center mb-8">
+                会社情報
+              </h1>
             </FadeInUp>
 
             <StaggerContainer>
