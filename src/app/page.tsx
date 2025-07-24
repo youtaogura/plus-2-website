@@ -10,6 +10,45 @@ import ScaleOnHover from "@/components/animations/ScaleOnHover";
 import Button from "@/components/animations/Button";
 
 export default function Home() {
+  const services = [
+    {
+      icon: "/icons/rocket.svg",
+      title: "WebシステムMVP開発",
+      description: "アイデアを素早く形に。最小構成でシステム導入を成功に導きます",
+      href: "/services/mvp-dev"
+    },
+    {
+      icon: "/icons/cog.svg",
+      title: "業務効率化ツール開発",
+      description: "Excel や紙での手作業をWeb化・自動化",
+      href: "/services/efficiency-tools"
+    },
+    {
+      icon: "/icons/arrow-left-right.svg",
+      title: "外部サービス連携開発",
+      description: "LINE、X、ChatGPTなどあらゆるサービスと連携するシステムを開発",
+      href: "/services/mobile-dev"
+    },
+    {
+      icon: "/icons/tablet-smartphone.svg",
+      title: "モバイルアプリ開発",
+      description: "完全オリジナルアプリ開発を低価格で実現",
+      href: "/services/mobile-dev"
+    },
+    {
+      icon: "/icons/wrench.svg",
+      title: "既存システム改修",
+      description: "レガシーシステムの改修・アップデート",
+      href: "/services/legacy-support"
+    },
+    {
+      icon: "/icons/handshake.svg",
+      title: "AI活用・ITサービス導入支援",
+      description: "「何から始めれば？」を一緒に考えます",
+      href: "/services/idea-consulting"
+    }
+  ];
+
   return (
     <PageTransition>
       <div className="min-h-screen">
@@ -34,24 +73,24 @@ export default function Home() {
             </div>
             
             <div className="absolute inset-0">
-              <div className="absolute inset-y-12 inset-x-0 bg-blue-900/70"></div>
+              <div className="absolute inset-y-12 inset-x-0 bg-slate-900/70"></div>
             </div>
           </div>
           
           {/* コンテンツ */}
           <div className="container mx-auto px-4 text-center relative z-10">
             <TypeWriter 
-              text="その IT 化、無理だと思っていませんか？"
+              text="IT導入・DX。始めるなら今です。"
               className="text-4xl md:text-6xl font-bold mb-6 block"
             />
             <FadeInUp delay={1.5}>
-              <p className="text-xl md:text-2xl mb-8 opacity-90">
-                生成 AI × 小規模開発で、あきらめていた DX が実現できます。
+              <p className="text-xl md:text-2xl mb-4">
+                生成AI × 小規模開発で、あなたのアイデアを素早く形に
               </p>
             </FadeInUp>
             <FadeInUp delay={2}>
-              <p className="text-lg mb-8 opacity-80">
-                低コスト・短納期でまず形に。
+              <p className="text-lg mb-8">
+                従来よりも圧倒的に効率化されたシステム開発を低コストでご提供
               </p>
             </FadeInUp>
             <FadeInUp delay={2.5}>
@@ -68,10 +107,16 @@ export default function Home() {
         </section>
 
         {/* 共感セクション（課題提示） */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
+        <section className="py-16 bg-gray-50 relative">
+          {/* 背景飾り文字 */}
+          <div className="absolute top-0 left-4 flex items-center justify-center pointer-events-none">
+            <span className="text-[20rem] md:text-[12rem] font-bold text-white select-none tracking-tighter leading-none">
+              Problems
+            </span>
+          </div>
+          <div className="container mx-auto px-4 relative z-10">
             <FadeInUp>
-              <h2 className="text-3xl font-bold text-center mb-12">こんなお悩みありませんか？</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">よくあるIT導入・DXのお悩み</h2>
             </FadeInUp>
             <StaggerContainer className="grid md:grid-cols-3 gap-8">
               <StaggerItem>
@@ -79,8 +124,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">💸</span>
                   </div>
-                  <p className="text-gray-700">
-                    開発会社に相談したら高額な見積もりで断念した
+                  <p className="text-gray-700 text-lg font-semibold">
+                    開発会社に相談したら高額な見積もりで断念
+                  </p>
+                  <p className="text-gray-700 text-sm">
+                    まだまだIT導入・DXは大企業中心で、中小企業にはコスト面で課題が残ります
                   </p>
                 </div>
               </StaggerItem>
@@ -89,8 +137,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">📊</span>
                   </div>
-                  <p className="text-gray-700">
-                    エクセル管理が煩雑で業務に支障が出ている
+                  <p className="text-gray-700 text-lg font-semibold">
+                    ノーコードツールでアプリを作ろうとしたが結局失敗
+                  </p>
+                   <p className="text-gray-700 text-sm">
+                    簡単なWebサイトは作れても、業務レベルのプロダクトには専門知識が必要です
                   </p>
                 </div>
               </StaggerItem>
@@ -99,8 +150,11 @@ export default function Home() {
                   <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">❓</span>
                   </div>
-                  <p className="text-gray-700">
-                    Web サービスを試したいが、何から始めればいいか分からない
+                  <p className="text-gray-700 text-lg font-semibold">
+                    自社の業務フローに合う既存のサービスがない
+                  </p>
+                  <p className="text-gray-700 text-sm">
+                    自社に必要ない機能が多すぎたり、業務フローが特殊で適用しにくい
                   </p>
                 </div>
               </StaggerItem>
@@ -109,155 +163,100 @@ export default function Home() {
         </section>
 
         {/* 解決アプローチ紹介 */}
-        <section className="py-16">
-          <div className="container mx-auto px-4">
+        <section className="py-16 relative">
+          {/* 背景飾り文字 */}
+          <div className="absolute z-[-1] top-0 left-4 flex items-center justify-center pointer-events-none">
+            <span className="text-[20rem] md:text-[12rem] font-bold text-gray-50 select-none tracking-tighter leading-none">
+              Solutions
+            </span>
+          </div>
+          <div className="container mx-auto px-4 z-1 relative">
             <FadeInUp>
-              <h2 className="text-3xl font-bold text-center mb-12">プラスツーシステムの解決アプローチ</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">アプローチ</h2>
             </FadeInUp>
             <StaggerContainer className="grid md:grid-cols-3 gap-8">
               <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 text-center h-full">
+                <div className="bg-white rounded-lg shadow-md p-6 text-center h-full">
                   <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">🎯</span>
                   </div>
-                  <h3 className="text-xl font-semibold mb-3">小規模でも依頼できる</h3>
-                  <p className="text-gray-600">
-                    従来の開発会社では対応が難しい小さなIT導入ニーズにも柔軟に対応
+                  <h3 className="text-xl font-semibold mb-3">小規模からスタート</h3>
+                  <p className="text-gray-600 text-sm">
+                    IT導入はスモールスタートが成功の鉄則
                   </p>
-                </ScaleOnHover>
+                  <p className="text-gray-600 text-sm">
+                    従来の開発会社にはないスピードとコスト感でDXを支援
+                  </p>
+                </div>
               </StaggerItem>
               <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 text-center h-full">
+                <div className="bg-white rounded-lg shadow-md p-6 text-center h-full">
                   <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">🤖</span>
                   </div>
                   <h3 className="text-xl font-semibold mb-3">生成 AI で効率化された開発</h3>
-                  <p className="text-gray-600">
-                    最新の生成AI技術を活用し、開発コストを大幅に削減
+                  <p className="text-gray-600 text-sm">
+                    最新の生成AI技術によって従来より圧倒的に効率化されたシステム開発フロー<br/>
+                    LINE・X・Excel・ChatGPTなどあらゆるサービスとの連携も低コストで実現
                   </p>
-                </ScaleOnHover>
+                </div>
               </StaggerItem>
               <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md p-6 text-center h-full">
+                <div className="bg-white rounded-lg shadow-md p-6 text-center h-full">
                   <div className="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <span className="text-2xl">⚡</span>
                   </div>
                   <h3 className="text-xl font-semibold mb-3">スピーディかつ丁寧な対応</h3>
-                  <p className="text-gray-600">
-                    一人体制だからこそ実現できる、素早い意思決定と手厚いサポート
+                  <p className="text-gray-600 text-sm">
+                    豊富なIT開発の経験と丁寧なコミュニケーションで、業務の改善に本当に必要なものだけを開発
                   </p>
-                </ScaleOnHover>
+                </div>
               </StaggerItem>
             </StaggerContainer>
           </div>
         </section>
 
         {/* サービス紹介カード */}
-        <section className="py-16 bg-gray-50">
-          <div className="container mx-auto px-4">
+        <section className="py-16 bg-gray-50 relative">
+          {/* 背景飾り文字 */}
+          <div className="absolute top-0 left-4 flex items-center justify-center pointer-events-none">
+            <span className="text-[20rem] md:text-[12rem] font-bold text-white select-none tracking-tighter leading-none">
+              Services
+            </span>
+          </div>
+
+          <div className="container mx-auto px-4 z-1 relative">
             <FadeInUp>
               <h2 className="text-3xl font-bold text-center mb-12">サービス一覧</h2>
             </FadeInUp>
-            <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                  <div className="p-6">
-                    <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                      <span className="text-xl">🛠️</span>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">業務効率化ツール開発</h3>
-                    <p className="text-gray-600 mb-4">
-                      Excel や紙での手作業をWeb化・自動化
-                    </p>
-                    <Link 
-                      href="/services/efficiency-tools"
-                      className="text-blue-600 hover:text-blue-800 font-medium"
-                    >
-                      詳細を見る →
-                    </Link>
-                  </div>
-                </ScaleOnHover>
-              </StaggerItem>
-              
-              <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                  <div className="p-6">
-                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                      <span className="text-xl">🚀</span>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">MVP 開発・新規事業支援</h3>
-                    <p className="text-gray-600 mb-4">
-                      アイデアを素早く形に。最小構成でスピード検証
-                    </p>
-                    <Link 
-                      href="/services/mvp-dev"
-                      className="text-blue-600 hover:text-blue-800 font-medium"
-                    >
-                      詳細を見る →
-                    </Link>
-                  </div>
-                </ScaleOnHover>
-              </StaggerItem>
-
-              <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                  <div className="p-6">
-                    <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
-                      <span className="text-xl">📱</span>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">モバイルアプリ開発</h3>
-                    <p className="text-gray-600 mb-4">
-                      iOS・Android対応のモバイルアプリケーション開発
-                    </p>
-                    <Link 
-                      href="/services/mobile-dev"
-                      className="text-blue-600 hover:text-blue-800 font-medium"
-                    >
-                      詳細を見る →
-                    </Link>
-                  </div>
-                </ScaleOnHover>
-              </StaggerItem>
-
-              <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                  <div className="p-6">
-                    <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
-                      <span className="text-xl">🔧</span>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">既存システム改修</h3>
-                    <p className="text-gray-600 mb-4">
-                      レガシーシステムの改修・現代化
-                    </p>
-                    <Link 
-                      href="/services/legacy-support"
-                      className="text-blue-600 hover:text-blue-800 font-medium"
-                    >
-                      詳細を見る →
-                    </Link>
-                  </div>
-                </ScaleOnHover>
-              </StaggerItem>
-
-              <StaggerItem>
-                <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full">
-                  <div className="p-6">
-                    <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
-                      <span className="text-xl">🤝</span>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-2">AI・新規アイデア相談</h3>
-                    <p className="text-gray-600 mb-4">
-                      「何から始めれば？」を一緒に考えます
-                    </p>
-                    <Link 
-                      href="/services/idea-consulting"
-                      className="text-blue-600 hover:text-blue-800 font-medium"
-                    >
-                      詳細を見る →
-                    </Link>
-                  </div>
-                </ScaleOnHover>
-              </StaggerItem>
+            <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6">
+              {services.map((service, index) => (
+                <StaggerItem key={index}>
+                  <Link href={service.href} className="block h-full">
+                    <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full relative flex flex-col hover:shadow-lg transition-shadow">
+                      {/* 背景SVG */}
+                      <div className="absolute bottom-[-30%] right-0 opacity-8 pointer-events-none">
+                        <img 
+                          src={service.icon} 
+                          alt="" 
+                          className="w-44 h-44 text-gray-300"
+                        />
+                      </div>
+                      <div className="p-6 relative z-10 flex-1 flex flex-col" >
+                        <h3 className="text-lg font-semibold mb-2">{service.title}</h3>
+                        <p className="text-gray-600 mb-4 text-sm flex-1">
+                          {service.description}
+                        </p>
+                        <div className="flex justify-end">
+                          <span className="text-blue-600 font-medium">
+                            詳細を見る
+                          </span>
+                        </div>
+                      </div>
+                    </ScaleOnHover>
+                  </Link>
+                </StaggerItem>
+              ))}
             </StaggerContainer>
           </div>
         </section>
