@@ -1,9 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import PageTransition from '@/components/animations/PageTransition';
 import FadeInUp from '@/components/animations/FadeInUp';
 import FadeInLeft from '@/components/animations/FadeInLeft';
 import FadeInRight from '@/components/animations/FadeInRight';
@@ -46,9 +43,7 @@ export default function Contact() {
 
   if (isSubmitted) {
     return (
-      <PageTransition>
-        <div className="min-h-screen">
-          <Header />
+      <>
           {/* 送信完了メッセージ */}
           <section className="py-32">
             <div className="container mx-auto px-4 text-center">
@@ -109,16 +104,12 @@ export default function Contact() {
               </div>
             </div>
           </section>
-          <Footer />
-        </div>
-      </PageTransition>
+      </>
     );
   }
 
   return (
-    <PageTransition>
-      <div className="min-h-screen">
-        <Header />
+    <>
         {/* ヘッダー */}
         <section className="bg-blue-600 text-white py-16">
           <div className="container mx-auto px-4">
@@ -372,9 +363,6 @@ export default function Contact() {
             </div>
           </div>
         </section>
-
-        <Footer />
-      </div>
-    </PageTransition>
+    </>
   );
 }

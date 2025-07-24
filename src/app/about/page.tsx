@@ -1,15 +1,10 @@
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import PageTransition from '@/components/animations/PageTransition';
 import FadeInUp from '@/components/animations/FadeInUp';
 import StaggerContainer from '@/components/animations/StaggerContainer';
 import StaggerItem from '@/components/animations/StaggerItem';
 
 export default function About() {
   return (
-    <PageTransition>
-      <div className="min-h-screen">
-        <Header />
+    <>
         {/* 会社情報 */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
@@ -67,9 +62,6 @@ export default function About() {
             </div>
           </div>
         </section>
-
-        <Footer />
-      </div>
-    </PageTransition>
+    </>
   );
 }

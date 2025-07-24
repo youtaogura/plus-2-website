@@ -1,7 +1,4 @@
 import Link from 'next/link';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import PageTransition from '@/components/animations/PageTransition';
 import TypeWriter from '@/components/animations/TypeWriter';
 import FadeInUp from '@/components/animations/FadeInUp';
 import StaggerContainer from '@/components/animations/StaggerContainer';
@@ -17,46 +14,44 @@ export default function Home() {
       title: 'WebシステムMVP開発',
       description:
         'アイデアを素早く形に。最小構成でシステム導入を成功に導きます',
-      href: '/services/mvp-dev',
+      href: '/services#mvp-dev',
     },
     {
       icon: '/icons/cog.svg',
       title: '業務効率化ツール開発',
       description: 'Excel や紙での手作業をWeb化・自動化',
-      href: '/services/efficiency-tools',
+      href: '/services#efficiency-tools',
     },
     {
       icon: '/icons/arrow-left-right.svg',
       title: '外部サービス連携開発',
       description:
         'LINE、X、ChatGPTなどあらゆるサービスと連携するシステムを開発',
-      href: '/services/integration-dev',
+      href: '/services#integration-dev',
     },
     {
       icon: '/icons/tablet-smartphone.svg',
       title: 'モバイルアプリ開発',
       description: '完全オリジナルアプリ開発を低価格で実現',
-      href: '/services/mobile-dev',
+      href: '/services#mobile-dev',
     },
     {
       icon: '/icons/wrench.svg',
       title: '既存システム改修',
       description: 'レガシーシステムの改修・アップデート',
-      href: '/services/legacy-support',
+      href: '/services#legacy-support',
     },
     {
       icon: '/icons/handshake.svg',
       title: 'AI活用・ITサービス導入支援',
       description:
         '業務について詳しく伺った上で、「何から始めれば？」を一緒に考えます',
-      href: '/services/idea-consulting',
+      href: '/services#idea-consulting',
     },
   ];
 
   return (
-    <PageTransition>
-      <div className="min-h-screen">
-        <Header />
+    <>
         {/* ヒーローセクション */}
         <section className="relative text-white py-20 overflow-hidden bg-violet-900">
           {/* SVG背景 */}
@@ -358,28 +353,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* CTAセクション */}
-        <section className="py-16 bg-slate-700 text-white relative">
-          <div className="container mx-auto px-4 text-center relative z-10">
-            <FadeInUp>
-              <h2 className="text-3xl font-bold mb-4">
-                まずはお気軽にご相談ください
-              </h2>
-            </FadeInUp>
-            <FadeInUp>
-              <p className="mb-8">アイデアの実現につながるご提案をいたします</p>
-            </FadeInUp>
-            <FadeInUp>
-              <Button className="inline-block text-white bg-violet-600 px-8 py-4 rounded-lg font-semibold text-lg">
-                <Link href="/contact">無料で相談する</Link>
-              </Button>
-            </FadeInUp>
-          </div>
-        </section>
-
-        <Footer />
-      </div>
-    </PageTransition>
+    </>
   );
 }
 

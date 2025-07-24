@@ -1,18 +1,12 @@
 import Link from 'next/link';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import PageTransition from '@/components/animations/PageTransition';
 import FadeInUp from '@/components/animations/FadeInUp';
 import StaggerContainer from '@/components/animations/StaggerContainer';
 import StaggerItem from '@/components/animations/StaggerItem';
 import ScaleOnHover from '@/components/animations/ScaleOnHover';
-import Button from '@/components/animations/Button';
 
 export default function Flow() {
   return (
-    <PageTransition>
-      <div className="min-h-screen">
-        <Header />
+    <>
         {/* ヘッダー */}
         <section className="bg-blue-600 text-white py-16">
           <div className="container mx-auto px-4">
@@ -465,40 +459,6 @@ export default function Flow() {
           </div>
         </section>
 
-        {/* CTA */}
-        <section className="py-16 bg-blue-50">
-          <div className="container mx-auto px-4 text-center">
-            <FadeInUp>
-              <h2 className="text-3xl font-bold mb-4">
-                まずはお気軽にご相談ください
-              </h2>
-            </FadeInUp>
-            <FadeInUp delay={0.2}>
-              <p className="text-xl text-gray-600 mb-8">
-                どんな小さなプロジェクトでも、丁寧にヒアリングからサポートいたします。
-              </p>
-            </FadeInUp>
-            <FadeInUp delay={0.4}>
-              <Button>
-                <Link
-                  href="/contact"
-                  className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors mr-4"
-                >
-                  無料相談を申し込む
-                </Link>
-              </Button>
-              <Link
-                href="/services"
-                className="inline-block border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
-              >
-                サービス一覧を見る
-              </Link>
-            </FadeInUp>
-          </div>
-        </section>
-
-        <Footer />
-      </div>
-    </PageTransition>
+    </>
   );
 }
