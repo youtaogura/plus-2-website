@@ -12,7 +12,7 @@ export default function Header() {
         <div className="flex justify-between items-center py-3">
           {/* ロゴ */}
           <Link href="/" className="flex items-center">
-            <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+            <div className="w-8 h-8 bg-violet-400 rounded-lg flex items-center justify-center mr-3">
               <span className="text-white font-bold text-sm">+2</span>
             </div>
             <span className="font-bold text-xl text-gray-900">
@@ -24,13 +24,13 @@ export default function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <Link
               href="/about"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
+              className="text-gray-700 hover:text-violet-600 transition-colors"
             >
               会社概要
             </Link>
 
             <div className="relative group">
-              <button className="text-gray-700 hover:text-blue-600 transition-colors flex items-center">
+              <button className="text-gray-700 hover:text-violet-600 transition-colors flex items-center">
                 サービス
                 <svg
                   className="w-4 h-4 ml-1"
@@ -51,44 +51,44 @@ export default function Header() {
                 <div className="py-2">
                   <Link
                     href="/services"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     サービス一覧
                   </Link>
                   <hr className="my-1" />
                   <Link
                     href="/services/efficiency-tools"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     🛠️ 業務効率化ツール開発
                   </Link>
                   <Link
                     href="/services/mvp-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     🚀 MVP開発・新規事業支援
                   </Link>
                   <Link
                     href="/services/mobile-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     📱 モバイルアプリ開発
                   </Link>
                   <Link
                     href="/services/legacy-support"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     🔧 既存システム改修
                   </Link>
                   <Link
                     href="/services/idea-consulting"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     🤝 AI・新規アイデア相談
                   </Link>
                   <Link
                     href="/services/integration-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
                   >
                     🔗 外部サービス連携開発
                   </Link>
@@ -98,21 +98,14 @@ export default function Header() {
 
             <Link
               href="/flow"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
+              className="text-gray-700 hover:text-violet-600 transition-colors"
             >
               開発の流れ
             </Link>
 
             <Link
-              href="/faq"
-              className="text-gray-700 hover:text-blue-600 transition-colors"
-            >
-              よくある質問
-            </Link>
-
-            <Link
               href="/contact"
-              className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium"
+              className="bg-violet-600 text-white px-4 py-2 rounded-lg hover:bg-violet-700 transition-colors font-medium"
             >
               お問い合わせ
             </Link>
@@ -154,7 +147,7 @@ export default function Header() {
             <nav className="flex flex-col space-y-4">
               <Link
                 href="/about"
-                className="text-gray-700 hover:text-blue-600 transition-colors"
+                className="text-gray-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 会社概要
@@ -163,7 +156,7 @@ export default function Header() {
               <div className="border-l-2 border-gray-200 pl-4">
                 <Link
                   href="/services"
-                  className="block text-gray-700 hover:text-blue-600 transition-colors mb-2 font-medium"
+                  className="block text-gray-700 hover:text-violet-600 transition-colors mb-2 font-medium"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   サービス一覧
@@ -171,42 +164,42 @@ export default function Header() {
                 <div className="space-y-2 text-sm">
                   <Link
                     href="/services/efficiency-tools"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     🛠️ 業務効率化ツール開発
                   </Link>
                   <Link
                     href="/services/mvp-dev"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     🚀 MVP開発・新規事業支援
                   </Link>
                   <Link
                     href="/services/mobile-dev"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     📱 モバイルアプリ開発
                   </Link>
                   <Link
                     href="/services/legacy-support"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     🔧 既存システム改修
                   </Link>
                   <Link
                     href="/services/idea-consulting"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     🤝 AI・新規アイデア相談
                   </Link>
                   <Link
                     href="/services/integration-dev"
-                    className="block text-gray-600 hover:text-blue-600 transition-colors"
+                    className="block text-gray-600 hover:text-violet-600 transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     🔗 外部サービス連携開発
@@ -216,7 +209,7 @@ export default function Header() {
 
               <Link
                 href="/flow"
-                className="text-gray-700 hover:text-blue-600 transition-colors"
+                className="text-gray-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 開発の流れ
@@ -224,7 +217,7 @@ export default function Header() {
 
               <Link
                 href="/faq"
-                className="text-gray-700 hover:text-blue-600 transition-colors"
+                className="text-gray-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 よくある質問
@@ -232,7 +225,7 @@ export default function Header() {
 
               <Link
                 href="/contact"
-                className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium text-center"
+                className="bg-violet-600 text-white px-4 py-2 rounded-lg hover:bg-violet-700 transition-colors font-medium text-center"
                 onClick={() => setIsMenuOpen(false)}
               >
                 お問い合わせ
