@@ -62,14 +62,14 @@ export default function Services() {
         <section
           key={service.id}
           id={service.id}
-          className={`py-16 relative ${index % 2 === 1 ? 'bg-slate-50' : 'bg-white'}`}
+          className={`max-w-[100vw] overflow-x-hidden py-16 relative ${index % 2 === 1 ? 'bg-slate-50' : 'bg-white'}`}
         >
           <Image
             src={service.icon}
             alt={service.title}
             width={160}
             height={160}
-            className={`w-140 h-140 absolute top-0 ${index % 2 === 1 ? 'left-[10%]' : 'right-[10%]'} text-slate-300 opacity-8`}
+            className={`w-64 md:w-140 h-64 md:h-140 absolute top-[6%] md:top-0 ${index % 2 === 1 ? 'left-[10%]' : 'right-[10%]'} text-slate-300 opacity-8`}
           />
           <div className="container mx-auto px-4 z-1 relative">
             <div className="max-w-6xl mx-auto">

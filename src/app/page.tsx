@@ -323,9 +323,9 @@ const DecorativeBgText = ({
   className: string;
 }) => {
   return (
-    <div className="absolute top-0 left-4 flex items-center justify-center pointer-events-none">
+    <div className="max-w-[100vw] overflow-x-hidden absolute top-6 md:top-0 left-0 pl-8 flex items-center justify-center pointer-events-none">
       <span
-        className={`text-[20rem] md:text-[12rem] font-bold select-none tracking-tighter leading-none ${className}`}
+        className={`text-[6rem] md:text-[12rem] font-bold select-none tracking-tighter leading-none ${className}`}
       >
         {text}
       </span>

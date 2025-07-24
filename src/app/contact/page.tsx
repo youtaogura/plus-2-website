@@ -97,7 +97,7 @@ export default function Contact() {
           </FadeInUp>
           <FadeInUp delay={0.2}>
             <p className="text-md text-center opacity-90">
-              お気軽にご相談ください。初回相談は完全無料です。
+              まずはお気軽にご相談ください。
             </p>
           </FadeInUp>
         </div>
