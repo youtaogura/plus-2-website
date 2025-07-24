@@ -29,72 +29,12 @@ export default function Header() {
               会社概要
             </Link>
 
-            <div className="relative group">
-              <button className="text-gray-700 hover:text-violet-600 transition-colors flex items-center">
-                サービス
-                <svg
-                  className="w-4 h-4 ml-1"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M19 9l-7 7-7-7"
-                  />
-                </svg>
-              </button>
-
-              <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                <div className="py-2">
-                  <Link
-                    href="/services"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    サービス一覧
-                  </Link>
-                  <hr className="my-1" />
-                  <Link
-                    href="/services/efficiency-tools"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    🛠️ 業務効率化ツール開発
-                  </Link>
-                  <Link
-                    href="/services/mvp-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    🚀 MVP開発・新規事業支援
-                  </Link>
-                  <Link
-                    href="/services/mobile-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    📱 モバイルアプリ開発
-                  </Link>
-                  <Link
-                    href="/services/legacy-support"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    🔧 既存システム改修
-                  </Link>
-                  <Link
-                    href="/services/idea-consulting"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    🤝 AI・新規アイデア相談
-                  </Link>
-                  <Link
-                    href="/services/integration-dev"
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-violet-50 hover:text-violet-600"
-                  >
-                    🔗 外部サービス連携開発
-                  </Link>
-                </div>
-              </div>
-            </div>
+            <Link
+              href="/services"
+              className="text-gray-700 hover:text-violet-600 transition-colors"
+            >
+              サービス
+            </Link>
 
             <Link
               href="/flow"
@@ -153,59 +93,13 @@ export default function Header() {
                 会社概要
               </Link>
 
-              <div className="border-l-2 border-gray-200 pl-4">
-                <Link
-                  href="/services"
-                  className="block text-gray-700 hover:text-violet-600 transition-colors mb-2 font-medium"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  サービス一覧
-                </Link>
-                <div className="space-y-2 text-sm">
-                  <Link
-                    href="/services/efficiency-tools"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    🛠️ 業務効率化ツール開発
-                  </Link>
-                  <Link
-                    href="/services/mvp-dev"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    🚀 MVP開発・新規事業支援
-                  </Link>
-                  <Link
-                    href="/services/mobile-dev"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    📱 モバイルアプリ開発
-                  </Link>
-                  <Link
-                    href="/services/legacy-support"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    🔧 既存システム改修
-                  </Link>
-                  <Link
-                    href="/services/idea-consulting"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    🤝 AI・新規アイデア相談
-                  </Link>
-                  <Link
-                    href="/services/integration-dev"
-                    className="block text-gray-600 hover:text-violet-600 transition-colors"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    🔗 外部サービス連携開発
-                  </Link>
-                </div>
-              </div>
+              <Link
+                href="/services"
+                className="text-gray-700 hover:text-violet-600 transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                サービス
+              </Link>
 
               <Link
                 href="/flow"

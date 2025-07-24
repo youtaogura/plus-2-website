@@ -18,7 +18,7 @@ export default function Button({ children, className = '' }: PulseButtonProps) {
         scale: 1.05,
       }}
       whileTap={{ scale: 0.95 }}
-      className={className}
+      className={`${className} hover:cursor-pointer`}
     >
       {children}
     </motion.div>

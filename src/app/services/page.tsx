@@ -3,7 +3,6 @@ import FadeInUp from '@/components/animations/FadeInUp';
 import StaggerContainer from '@/components/animations/StaggerContainer';
 import StaggerItem from '@/components/animations/StaggerItem';
 import ScaleOnHover from '@/components/animations/ScaleOnHover';
-import Button from '@/components/animations/Button';
 import Image from 'next/image';
 
 export default function Services() {
@@ -269,152 +268,150 @@ export default function Services() {
 
   return (
     <div className="bg-slate-50">
+      {/* ヘッダー */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <FadeInUp delay={0.01}>
+            <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
+              サービス一覧
+            </h1>
+          </FadeInUp>
+        </div>
+      </section>
 
-        {/* ヘッダー */}
-        <section className="py-16">
-          <div className="container mx-auto px-4">
-            <FadeInUp delay={0.01}>
-              <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
-                サービス一覧
-              </h1>
-            </FadeInUp>
-          </div>
-        </section>
+      {/* サービス一覧 */}
+      <section className="mb-16 relative">
+        <div className="container mx-auto px-4 z-1 relative">
+          <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6">
+            {services.map((service, index) => (
+              <StaggerItem key={index} className="md:min-h-36">
+                <Link href={`#${service.id}`} className="block h-full">
+                  <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full relative flex flex-col hover:shadow-lg transition-shadow cursor-pointer">
+                    {/* 背景SVG */}
+                    <div className="absolute bottom-[-30%] right-0 opacity-8 pointer-events-none">
+                      <Image
+                        src={service.icon}
+                        alt=""
+                        width={44}
+                        height={44}
+                        className="w-44 h-44 text-slate-300"
+                      />
+                    </div>
+                    <div className="p-6 relative z-10 flex-1 flex flex-col">
+                      <h3 className="text-lg font-semibold mb-2">
+                        {service.title}
+                      </h3>
+                      <p className="text-slate-600 text-sm flex-1">
+                        {service.subtitle}
+                      </p>
+                      {/* <p className="text-slate-700 mb-4 text-sm">
+                        {service.description}
+                      </p> */}
+                    </div>
+                  </ScaleOnHover>
+                </Link>
+              </StaggerItem>
+            ))}
+          </StaggerContainer>
+        </div>
+      </section>
 
-        {/* サービス一覧 */}
-        <section className="py-16 relative">
+      {/* 詳細セクション */}
+      {services.map((service, index) => (
+        <section
+          key={service.id}
+          id={service.id}
+          className={`py-16 relative ${index % 2 === 1 ? 'bg-slate-50' : 'bg-white'}`}
+        >
+          <Image
+            src={service.icon}
+            alt={service.title}
+            width={200}
+            height={200}
+            className={`w-180 h-180 absolute top-0 ${index % 2 === 1 ? 'left-0' : 'right-0'} text-slate-300 opacity-8`}
+          />
           <div className="container mx-auto px-4 z-1 relative">
-            <StaggerContainer className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6">
-              {services.map((service, index) => (
-                <StaggerItem key={index} className="md:min-h-41">
-                  <Link href={`#${service.id}`} className="block h-full">
-                    <ScaleOnHover className="bg-white rounded-lg shadow-md overflow-hidden h-full relative flex flex-col hover:shadow-lg transition-shadow cursor-pointer">
-                      {/* 背景SVG */}
-                      <div className="absolute bottom-[-30%] right-0 opacity-8 pointer-events-none">
-                        <Image
-                          src={service.icon}
-                          alt=""
-                          width={44}
-                          height={44}
-                          className="w-44 h-44 text-slate-300"
-                        />
-                      </div>
-                      <div className="p-6 relative z-10 flex-1 flex flex-col">
-                        <h3 className="text-lg font-semibold mb-2">
-                          {service.title}
-                        </h3>
-                        <p className="text-slate-600 mb-4 text-sm flex-1">
-                          {service.subtitle}
-                        </p>
-                        <p className="text-slate-700 mb-4 text-sm">
-                          {service.description}
-                        </p>
-                      </div>
-                    </ScaleOnHover>
-                  </Link>
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
-          </div>
-        </section>
+            <div className="max-w-6xl mx-auto">
+              <FadeInUp delay={0.01}>
+                <div className="text-center mb-12">
+                  <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    {service.title}
+                  </h2>
+                  <p className="text-xl text-slate-600 mt-2">
+                    {service.description}
+                  </p>
+                </div>
+              </FadeInUp>
 
-        {/* 詳細セクション */}
-        {services.map((service, index) => (
-          <section
-            key={service.id}
-            id={service.id}
-            className={`py-16 relative ${index % 2 === 1 ? 'bg-slate-50' : 'bg-white'}`}
-          >
-            <Image
-              src={service.icon}
-              alt={service.title}
-              width={200}
-              height={200}
-              className={`w-180 h-180 absolute top-0 ${index % 2 === 1 ? 'left-0' : 'right-0'} text-slate-300 opacity-8`}
-            />
-            <div className="container mx-auto px-4 z-1 relative">
-              <div className="max-w-6xl mx-auto">
-                <FadeInUp delay={0.01}>
-                  <div className="text-center mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                      {service.title}
-                    </h2>
-                    <p className="text-xl text-slate-600">{service.subtitle}</p>
+              <div className="grid lg:grid-cols-2 gap-12 mb-16">
+                <FadeInUp delay={0.2}>
+                  <div className="bg-white p-8 rounded-lg shadow-md">
+                    <h3 className="text-2xl font-bold mb-6 text-slate-700">
+                      課題
+                    </h3>
+                    <ul className="space-y-3">
+                      {service.problems.map((problem, problemIndex) => (
+                        <li
+                          key={problemIndex}
+                          className="flex items-center text-slate-700 border-l-red-600 border-l-4 pl-2"
+                        >
+                          {problem}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </FadeInUp>
 
-                <div className="grid lg:grid-cols-2 gap-12 mb-16">
-                  <FadeInUp delay={0.2}>
-                    <div className="bg-white p-8 rounded-lg shadow-md">
-                      <h3 className="text-2xl font-bold mb-6 text-red-800">
-                        現在の課題
-                      </h3>
-                      <ul className="space-y-3">
-                        {service.problems.map((problem, problemIndex) => (
-                          <li
-                            key={problemIndex}
-                            className="flex items-center text-slate-700"
-                          >
-                            <span className="text-red-500 mr-3">❌</span>
-                            {problem}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </FadeInUp>
-
-                  <FadeInUp delay={0.4}>
-                    <div className="bg-white p-8 rounded-lg shadow-md">
-                      <h3 className="text-2xl font-bold mb-6 text-green-800">
-                        解決後の改善
-                      </h3>
-                      <ul className="space-y-3">
-                        {service.solutions.map((solution, solutionIndex) => (
-                          <li
-                            key={solutionIndex}
-                            className="flex items-start text-slate-700"
-                          >
-                            <span className="text-green-500 mr-3 mt-1">✓</span>
-                            <span>{solution}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </FadeInUp>
-                </div>
-
-                <FadeInUp delay={0.6}>
-                  <div className="bg-white rounded-lg shadow-lg p-8">
-                    <h3 className="text-2xl font-bold mb-8 text-center">
-                      導入事例
+                <FadeInUp delay={0.4}>
+                  <div className="bg-white p-8 rounded-lg shadow-md">
+                    <h3 className="text-2xl font-bold mb-6 text-slate-700">
+                      解決
                     </h3>
-                    <div className="grid md:grid-cols-2 gap-8">
-                      {service.cases.map((caseItem, caseIndex) => (
-                        <div
-                          key={caseIndex}
-                          className="bg-violet-50 p-6 rounded-lg"
+                    <ul className="space-y-3">
+                      {service.solutions.map((solution, solutionIndex) => (
+                        <li
+                          key={solutionIndex}
+                          className="flex items-start text-slate-700 border-l-green-600 border-l-4 pl-2"
                         >
-                          <h4 className="text-lg font-semibold mb-2">
-                            {caseItem.title}
-                          </h4>
-                          {caseItem.subtitle && (
-                            <p className="text-slate-600 mb-3">
-                              {caseItem.subtitle}
-                            </p>
-                          )}
-                          <p className="text-sm text-violet-800">
-                            {caseItem.result}
-                          </p>
-                        </div>
+                          {solution}
+                        </li>
                       ))}
-                    </div>
+                    </ul>
                   </div>
                 </FadeInUp>
               </div>
-            </div>
-          </section>
-        ))}
 
+              <FadeInUp delay={0.6}>
+                <div className="bg-white rounded-lg shadow-lg p-8">
+                  <h3 className="text-2xl font-bold mb-8 text-center">
+                    導入事例
+                  </h3>
+                  <div className="grid md:grid-cols-2 gap-8">
+                    {service.cases.map((caseItem, caseIndex) => (
+                      <div
+                        key={caseIndex}
+                        className="bg-violet-50 p-6 rounded-lg"
+                      >
+                        <h4 className="text-lg font-semibold mb-2">
+                          {caseItem.title}
+                        </h4>
+                        {caseItem.subtitle && (
+                          <p className="text-slate-600 mb-3">
+                            {caseItem.subtitle}
+                          </p>
+                        )}
+                        <p className="text-sm text-violet-800">
+                          {caseItem.result}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </FadeInUp>
+            </div>
+          </div>
+        </section>
+      ))}
     </div>
   );
 }
