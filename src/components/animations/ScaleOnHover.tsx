@@ -11,7 +11,7 @@ interface ScaleOnHoverProps {
 
 export default function ScaleOnHover({
   children,
-  scale = 1.05,
+  scale = 1.02,
   className = '',
 }: ScaleOnHoverProps) {
   return (

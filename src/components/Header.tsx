@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import Button from './animations/Button';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function Header() {
             <div className="w-8 h-8 bg-violet-400 rounded-lg flex items-center justify-center mr-3">
               <span className="text-white font-bold text-sm">+2</span>
             </div>
-            <span className="font-bold text-xl text-gray-900">
+            <span className="font-bold text-xl text-slate-900">
               プラスツーシステム
             </span>
           </Link>
@@ -24,31 +25,21 @@ export default function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <Link
               href="/about"
-              className="text-gray-700 hover:text-violet-600 transition-colors"
+              className="font-semibold text-slate-700 hover:text-violet-600 transition-colors"
             >
               会社概要
             </Link>
 
             <Link
               href="/services"
-              className="text-gray-700 hover:text-violet-600 transition-colors"
+              className="font-semibold text-slate-700 hover:text-violet-600 transition-colors"
             >
               サービス
             </Link>
 
-            {/* <Link
-              href="/flow"
-              className="text-gray-700 hover:text-violet-600 transition-colors"
-            >
-              開発の流れ
-            </Link> */}
-
-            <Link
-              href="/contact"
-              className="bg-violet-600 text-white px-4 py-2 rounded-lg hover:bg-violet-700 transition-colors font-medium"
-            >
-              お問い合わせ
-            </Link>
+            <Button className="py-2 font-semibold bg-transparent text-violet-600 hover:bg-violet-600 hover:text-white px-4 py-2 rounded-lg transition-all">
+              <Link href="/contact">お問い合わせ</Link>
+            </Button>
           </nav>
 
           {/* モバイルメニューボタン */}
@@ -57,7 +48,7 @@ export default function Header() {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             <svg
-              className="w-6 h-6 text-gray-700"
+              className="w-6 h-6 text-slate-700"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -83,11 +74,11 @@ export default function Header() {
 
         {/* モバイルメニュー */}
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-gray-200">
+          <div className="md:hidden py-4 border-t border-slate-200">
             <nav className="flex flex-col space-y-4">
               <Link
                 href="/about"
-                className="text-gray-700 hover:text-violet-600 transition-colors"
+                className="font-semibold text-slate-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 会社概要
@@ -95,26 +86,10 @@ export default function Header() {
 
               <Link
                 href="/services"
-                className="text-gray-700 hover:text-violet-600 transition-colors"
+                className="font-semibold text-slate-700 hover:text-violet-600 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 サービス
-              </Link>
-
-              {/* <Link
-                href="/flow"
-                className="text-gray-700 hover:text-violet-600 transition-colors"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                開発の流れ
-              </Link> */}
-
-              <Link
-                href="/faq"
-                className="text-gray-700 hover:text-violet-600 transition-colors"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                よくある質問
               </Link>
 
               <Link

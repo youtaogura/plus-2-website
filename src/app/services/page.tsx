@@ -272,7 +272,7 @@ export default function Services() {
       <section className="py-16">
         <div className="container mx-auto px-4">
           <FadeInUp delay={0.01}>
-            <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
+            <h1 className="text-4xl md:text-3xl font-bold text-center mb-4">
               サービス一覧
             </h1>
           </FadeInUp>
@@ -334,10 +334,10 @@ export default function Services() {
             <div className="max-w-6xl mx-auto">
               <FadeInUp delay={0.01}>
                 <div className="text-center mb-12">
-                  <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                  <h2 className="text-2xl md:text-2xl font-bold mb-4">
                     {service.title}
                   </h2>
-                  <p className="text-xl text-slate-600 mt-2">
+                  <p className="text-md text-slate-600 mt-2">
                     {service.description}
                   </p>
                 </div>
@@ -346,14 +346,14 @@ export default function Services() {
               <div className="grid lg:grid-cols-2 gap-12 mb-16">
                 <FadeInUp delay={0.2}>
                   <div className="bg-white p-8 rounded-lg shadow-md">
-                    <h3 className="text-2xl font-bold mb-6 text-slate-700">
+                    <h3 className="text-xl font-bold mb-6 text-slate-700">
                       課題
                     </h3>
                     <ul className="space-y-3">
                       {service.problems.map((problem, problemIndex) => (
                         <li
                           key={problemIndex}
-                          className="flex items-center text-slate-700 border-l-red-600 border-l-4 pl-2"
+                          className="flex items-center text-sm text-slate-700 border-l-red-600 border-l-4 pl-2"
                         >
                           {problem}
                         </li>
@@ -364,14 +364,14 @@ export default function Services() {
 
                 <FadeInUp delay={0.4}>
                   <div className="bg-white p-8 rounded-lg shadow-md">
-                    <h3 className="text-2xl font-bold mb-6 text-slate-700">
+                    <h3 className="text-xl font-bold mb-6 text-slate-700">
                       解決
                     </h3>
                     <ul className="space-y-3">
                       {service.solutions.map((solution, solutionIndex) => (
                         <li
                           key={solutionIndex}
-                          className="flex items-start text-slate-700 border-l-green-600 border-l-4 pl-2"
+                          className="flex items-start text-sm text-slate-700 border-l-green-600 border-l-4 pl-2"
                         >
                           {solution}
                         </li>

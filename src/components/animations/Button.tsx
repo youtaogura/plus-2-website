@@ -15,9 +15,9 @@ export default function Button({ children, className = '' }: PulseButtonProps) {
         duration: 0.2,
       }}
       whileHover={{
-        scale: 1.05,
+        scale: 1.02,
       }}
-      whileTap={{ scale: 0.95 }}
+      whileTap={{ scale: 1 }}
       className={`${className} hover:cursor-pointer`}
     >
       {children}
