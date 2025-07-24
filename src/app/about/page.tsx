@@ -14,13 +14,13 @@ export default function About() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
-              <FadeInUp>
+              <FadeInUp delay={0.01}>
                 <h2 className="text-3xl font-bold mb-12 text-center">
                   会社情報
                 </h2>
               </FadeInUp>
 
-              <StaggerContainer className="">
+              <StaggerContainer>
                 <StaggerItem>
                   <div className="bg-white border border-gray-200 rounded-lg p-6 h-full">
                     <dl className="space-y-3">

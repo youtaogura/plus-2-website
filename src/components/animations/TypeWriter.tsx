@@ -29,7 +29,7 @@ export default function TypeWriter({
       y: 0,
       transition: {
         type: 'spring',
-        damping: 12,
+        damping: 20,
         stiffness: 200,
       },
     },
@@ -38,7 +38,7 @@ export default function TypeWriter({
       y: 20,
       transition: {
         type: 'spring',
-        damping: 12,
+        damping: 20,
         stiffness: 200,
       },
     },

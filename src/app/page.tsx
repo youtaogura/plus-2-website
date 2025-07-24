@@ -109,17 +109,17 @@ export default function Home() {
               text="IT導入・DX。始めるなら今です。"
               className="text-4xl md:text-6xl font-bold mb-6 block"
             />
-            <FadeInUp delay={1}>
+            <FadeInUp delay={0.5}>
               <p className="text-xl md:text-2xl mb-4">
                 生成AIを使ったスピード開発で、あなたのアイデアを素早く形に
               </p>
             </FadeInUp>
-            <FadeInUp delay={1.5}>
+            <FadeInUp delay={0.5}>
               <p className="text-lg mb-8">
                 従来よりも圧倒的に効率化されたシステム開発を低コストでご提供
               </p>
             </FadeInUp>
-            <FadeInUp delay={2}>
+            <FadeInUp delay={0.5}>
               <Button className="inline-block border-white text-white bg-violet-600 px-8 py-4 rounded-lg font-semibold text-lg">
                 <Link href="/contact">無料で相談する</Link>
               </Button>
@@ -366,10 +366,10 @@ export default function Home() {
                 まずはお気軽にご相談ください
               </h2>
             </FadeInUp>
-            <FadeInUp delay={0.3}>
+            <FadeInUp>
               <p className="mb-8">アイデアの実現につながるご提案をいたします</p>
             </FadeInUp>
-            <FadeInUp delay={0.6}>
+            <FadeInUp>
               <Button className="inline-block text-white bg-violet-600 px-8 py-4 rounded-lg font-semibold text-lg">
                 <Link href="/contact">無料で相談する</Link>
               </Button>
